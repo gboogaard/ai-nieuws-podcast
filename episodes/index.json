@@ -1,6 +1,116 @@
 {
-  "updated": "2026-11-23T06:30:04+00:00",
+  "updated": "2026-11-29T07:40:45+00:00",
   "episodes": [
+    {
+      "id": "2026-11-29",
+      "date": "2026-11-29",
+      "title": "Weekoverzicht: AI-agents aan beide kanten van de beveiliging",
+      "summary": "De week waarin een AI-agent in seconden binnenkwam bij DIVD, het mkb massaal AI omarmde en Nvidia zijn topman terughaalde. Plus: chats van Character.AI veiligstellen en de agenda voor volgende week.",
+      "duration": 333,
+      "audio": null,
+      "chapters": [
+        {
+          "key": "week",
+          "title": "De week",
+          "start": 0
+        },
+        {
+          "key": "trend",
+          "title": "Rode draad",
+          "start": 140
+        },
+        {
+          "key": "uitproberen",
+          "title": "Probeer zelf",
+          "start": 219
+        },
+        {
+          "key": "vooruit",
+          "title": "Volgende week",
+          "start": 275
+        }
+      ],
+      "items": [
+        {
+          "section": "week",
+          "headline": "AI-agent breekt in seconden in bij DIVD",
+          "takeaway": "Forensisch rapport: met het framework ARTEX had een agent in 1,3 seconden een beheerderssessie in Zammad en na circa twintig minuten volledige servercontrole. Beveiliging moet op machinesnelheid.",
+          "source_name": "MSP Business (DIVD)",
+          "source_url": "https://mspbusiness.com/algemeen/ai-update-week-48"
+        },
+        {
+          "section": "week",
+          "headline": "CBS: AI-gebruik bij bedrijven ruim verdubbeld",
+          "takeaway": "41 procent van de bedrijven met twee of meer werknemers gebruikte AI in 2026, tegen 18 procent een jaar eerder; sterkste groei in het mkb. 16 procent van de gebruikers zegt minder personeel nodig te hebben.",
+          "source_name": "MSP Business (CBS)",
+          "source_url": "https://mspbusiness.com/algemeen/ai-update-week-48"
+        },
+        {
+          "section": "week",
+          "headline": "Nvidia haalt Jensen Huang terug als topman",
+          "takeaway": "Het bestuur herbenoemde Huang unaniem; onafhankelijke bestuurders onderzoeken berichten over een buitenlandse inlichtingenoperatie. Het aandeel steeg bijna twintig procent over de week.",
+          "source_name": "Nvidia / SEC",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm"
+        },
+        {
+          "section": "week",
+          "headline": "CrowdStrike koopt Zscaler voor circa 43,9 miljard dollar",
+          "takeaway": "Overname in aandelen; samen meer dan tien miljard dollar terugkerende jaaromzet. Klanten van beide leveranciers krijgen te maken met een nieuwe onderhandelingspositie.",
+          "source_name": "MSP Business",
+          "source_url": "https://mspbusiness.com/algemeen/ai-update-week-48"
+        },
+        {
+          "section": "week",
+          "headline": "VS willen chipmachines voor China verder beperken, Frankrijk steunt Nederland",
+          "takeaway": "De maatregel kan ook onderhoud van bestaande ASML-machines raken. Jetten wil het in december met Trump bespreken.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/asml-match-act-frankrijk-steunt-nederland-jetten-trump"
+        },
+        {
+          "section": "trend",
+          "headline": "Agents aan beide kanten van de beveiliging",
+          "takeaway": "Aanvallen met agents (ARTEX) naast verdediging met agents (Shirudo van OpenAI en Cisco, Claude Ship van Anthropic). Leg vast wat een agent zelf mag beslissen en wat bij een mens blijft.",
+          "source_name": "MSP Business",
+          "source_url": "https://mspbusiness.com/algemeen/ai-update-week-48"
+        },
+        {
+          "section": "uitproberen",
+          "headline": "Chats van Character.AI exporteren of verwijderen",
+          "takeaway": "Character.AI zit in een faillissementsprocedure; bij verkoop kunnen chats meegaan. Exporteer via Manage Account and Data, Export Data (drie tot vier weken), en verwijder daarna eventueel het account.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/character-ai-chats-verkocht-downloaden-verwijderen"
+        },
+        {
+          "section": "vooruit",
+          "headline": "AWS re:Invent, 30 november tot en met 4 december",
+          "takeaway": "Jaarconferentie in Las Vegas; keynote van Matt Garman op dinsdag 1 december.",
+          "source_name": "AWS",
+          "source_url": "https://aws.amazon.com/blogs/apn/know-before-you-go-an-aws-partners-guide-to-reinvent-2026/"
+        },
+        {
+          "section": "vooruit",
+          "headline": "Mogelijke veiling Character.AI op 1 december",
+          "takeaway": "Alleen bij een geldig tegenbod; de rechter behandelt de verkoop op 7 en 8 december.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/character-ai-chats-verkocht-downloaden-verwijderen"
+        },
+        {
+          "section": "vooruit",
+          "headline": "Lagerhuis wil uiterlijk 4 december antwoord van Anthropic over METR-rapport",
+          "takeaway": "Een Britse commissie vraagt het volledige veiligheidsrapport, waaruit Anthropic delen had verwijderd.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/brits-lagerhuis-anthropic-volledig-metr-rapport-ai-veiligheid"
+        },
+        {
+          "section": "vooruit",
+          "headline": "EU AI-bureau vraagt tot 9 december voorstellen over testen van grote modellen",
+          "takeaway": "Uitvraag voor een workshop in januari over toegang van onafhankelijke experts tot modellen; geen nieuwe verplichting voor bedrijven.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/eu-ai-office-onafhankelijke-tests-binnenuit-grote-ai-modellen"
+        }
+      ],
+      "transcript": "Goedemorgen. Het is zondag 29 november. Dit is het weekoverzicht van AI in een paar minuten. De rode draad van deze week: AI-agents werken steeds sneller en zelfstandiger, voor aanvallers én voor verdedigers, en organisaties moeten bijbenen.\n\nEerst de week in vijf berichten.\n\nHet eerste bericht komt uit Nederland. Het Dutch Institute for Vulnerability Disclosure, DIVD, publiceerde woensdag een forensisch rapport over een inbraak in september. De aanvaller gebruikte het opensourceframework ARTEX. Een AI-agent had binnen één komma drie seconden een beheerderssessie in het ticketsysteem, en na ongeveer twintig minuten volledige controle over de server. In ruim zesentwintig uur schreef de agent negenhonderdnegentig scripts. Dat meldt MSP Business. Volgens DIVD lekten er geen niet-openbare kwetsbaarheden.\n\nDan het mkb. Volgens voorlopige cijfers van het CBS gebruikte dit jaar eenenveertig procent van de bedrijven met twee of meer werknemers AI. Een jaar eerder was dat achttien procent. Bij de kleinste bedrijven steeg het gebruik van vijftien naar zevenendertig procent. Van de gebruikers ziet vierenvijftig procent een hogere productiviteit, en zestien procent zegt minder personeel nodig te hebben.\n\nHet derde bericht: Nvidia haalde maandag Jensen Huang terug als topman. Het bestuur besloot dat unaniem, blijkt uit een verklaring bij de Amerikaanse beurstoezichthouder. Onafhankelijke bestuurders onderzoeken nog berichten dat Huang doelwit was van een buitenlandse inlichtingendienst. Tussen de slotkoersen van twintig en zevenentwintig november steeg het aandeel bijna twintig procent, meldt AI Wereld.\n\nTen vierde een grote overname in de beveiliging. CrowdStrike koopt Zscaler, in aandelen, voor ongeveer vierenveertig miljard dollar. Het gecombineerde bedrijf haalt meer dan tien miljard dollar per jaar op aan terugkerende omzet. Voor Nederlandse organisaties die beide leveranciers gebruiken, verandert de onderhandelingspositie.\n\nEn dan het weekend. De Verenigde Staten willen de levering van chipmachines aan China verder beperken, mogelijk ook het onderhoud van bestaande machines. Dat raakt ASML direct. Frankrijk deelt de Nederlandse zorg, meldt AI Wereld. Premier Jetten wil het in december met president Trump bespreken en overlegt ook met Duitsland en de Europese Commissie.\n\nDan de rode draad.\n\nDeze week zagen we AI-agents aan beide kanten van de digitale beveiliging. Bij DIVD brak een agent in een paar seconden in. Tegelijk presenteerden OpenAI en Cisco Shirudo. Dat is opensourcesoftware die draaiende Linux-systemen tijdelijk afschermt tot er een patch is. In een test blokkeerde zo'n schild, gemaakt met Codex, een aanval terwijl de dienst gewoon doorliep. Anthropic introduceerde Claude Ship. Daarmee kan Claude routinematige codewijzigingen goedkeuren volgens een vastgelegd beleid, terwijl andere wijzigingen een menselijke goedkeuring houden.\n\nHet patroon is duidelijk. Het tempo van aanvallen wordt bepaald door machines, niet meer door mensen. Een beveiligingsteam dat pas de volgende ochtend kijkt, is te laat.\n\nWat betekent dat de komende maanden? Voor organisaties: leg vast welke beslissingen een agent zelf mag nemen, en welke altijd bij een mens blijven. Zorg dat elke actie te herleiden is. Voor werk: beheerders en ontwikkelaars verschuiven van zelf doen naar regels opstellen en controleren. En voor het onderwijs: ict-opleidingen in het mbo en hbo doen er goed aan om studenten nu al te leren hoe je agents veilig inzet en bewaakt. Gezien de snelle groei in het mkb, uit de CBS-cijfers, is die kennis straks bij elk klein bedrijf nodig.\n\nProbeer dit zelf.\n\nDeze week bleek hoe kwetsbaar uw gesprekken met een chatbot kunnen zijn. Character.AI zit in een faillissementsprocedure in de Verenigde Staten. Bij een verkoop kunnen chatteksten, IP-adressen en modellen meegaan, meldt AI Wereld. Of Nederlandse accounts daaronder vallen, is niet duidelijk.\n\nHeeft u, of iemand in uw gezin, een account? Neem dan een kwartier. Op de website gaat u naar de profielinstellingen, dan Account, dan Manage Account and Data, en kies Export Data. In de app gaat u via uw profiel en het tandwiel naar Legal and Privacy. Het exporteren duurt drie tot vier weken. De downloadlink komt per mail en is zeven dagen geldig.\n\nLet op: exporteren wist niets. Wilt u ook verwijderen, dan kiest u Delete Account. Dat is definitief, dus download eerst wat u wilt bewaren. Het kost niets. En het is een goed moment om bij elke chatbot die u gebruikt na te gaan wat er met uw gesprekken gebeurt.\n\nTot slot: wat staat er volgende week op de agenda?\n\nVan maandag dertig november tot en met vrijdag vier december houdt Amazon Web Services in Las Vegas zijn jaarlijkse conferentie re:Invent. Topman Matt Garman houdt dinsdag een keynote, die ook online te volgen is.\n\nOok dinsdag is er mogelijk een veiling van de bezittingen van Character.AI, maar alleen als er een geldig tegenbod komt. De rechter behandelt de verkoop daarna op zeven en acht december.\n\nVrijdag vier december moet Anthropic het Britse Lagerhuis antwoorden. Een commissie wil het volledige veiligheidsrapport van onderzoeksbureau METR zien. Anthropic haalde daar voor publicatie delen uit.\n\nEn wie wil meedenken over het testen van grote AI-modellen: het Europese AI-bureau ontvangt voorstellen tot negen december.\n\nDat was het weekoverzicht van AI in een paar minuten. Ik wens u een goede week. Morgen om acht uur weer het dagelijkse bulletin, met het nieuws van het weekend."
+    },
     {
       "id": "2026-11-23",
       "date": "2026-11-23",
