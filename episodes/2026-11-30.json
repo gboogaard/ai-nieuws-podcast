@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-30",
+  "title": "Geld voor AI-supercomputer Groningen schuift door naar 2027",
+  "summary": "De AI-fabriek in Groningen loopt vertraging op, het Catharina Ziekenhuis test een waarschuwingsmodel, Wallonië stopt een Google-datacenter en Nederlandse bedrijven verwachten door AI eerder meer dan minder personeel.",
+  "intro": "Goedemorgen. Het is maandag 30 november. Dit is AI in een paar minuten. Vandaag: het geld voor de AI-supercomputer in Groningen schuift door naar volgend jaar, Wallonië legt de bouw van een Google-datacenter stil, en Nederlandse bedrijven zien door AI eerder banen bijkomen dan verdwijnen.",
+  "sections": [
+    {
+      "key": "nl",
+      "title": "Nederland",
+      "script": "Het kabinet schuift veertig komma twee miljoen euro voor de AI-fabriek in Groningen door naar 2027. Dat blijkt uit de begroting, meldt AI Wereld. Het geld is voor de supercomputer, die nog niet is geplaatst. Het Europese samenwerkingsverband EuroHPC heeft de planning deels aangepast. SURF verwacht dat de machine begin 2028 volledig werkt. Bedrijven kunnen nu al via de Nederlandse AI-fabriek hulp vragen bij toegang tot Europese rekenkracht. Een bedrijf uit Drenthe kreeg zo vijfduizend rekenuren op een machine in Bulgarije. Een start-up die een eigen model wil trainen, hoeft dus niet op Groningen te wachten.\n\nDan de zorg. Het Catharina Ziekenhuis in Eindhoven test een AI-model op een verpleegafdeling. Het model leest gegevens uit het dossier en schat de kans dat een patiënt binnen een dag onverwacht naar de intensive care moet. De signalen worden nog niet in de zorg gebruikt. Artsen beoordelen achteraf of een waarschuwing op tijd kwam, of dat het een vals alarm was. Gaat de proef goed, dan volgt in 2027 een test in de praktijk. Voor andere ziekenhuizen is dit een bruikbaar model: eerst stil meekijken en meten, pas daarna de werkvloer laten beslissen."
+    },
+    {
+      "key": "wereld",
+      "title": "Wereldwijd",
+      "script": "Dan het nieuws uit het buitenland. In het Belgische Farciennes is de bouw van een Google-datacenter stilgelegd, meldt AI Wereld op basis van AFP. Google wilde het gebouw koelen met water uit de Samber, volgens het eigen plan zeshonderd kubieke meter per uur. Wallonië weigerde die vergunning. Op 7 januari beslist de Raad van State of die weigering wordt geschorst. Voor Nederlandse gemeenten en provincies wordt de keuze concreet: datacenters toelaten voor werkgelegenheid en digitale autonomie, of strenge eisen stellen aan water en stroom en het risico lopen dat investeringen naar het buitenland gaan.\n\nOpenAI heeft een tegenclaim ingediend tegen Apple. Apple beschuldigde in juli oud-medewerkers ervan bedrijfsgeheimen mee te nemen naar OpenAI. OpenAI stelt nu dat Apple leveranciers onder druk zette om niet met OpenAI samen te werken. Apple ontkent dat. Een rechter moet beslissen. Het conflict laat zien hoe de grote spelers hun eigen ecosystemen afschermen. Voor Nederlandse organisaties die AI inbouwen in hun diensten wordt de afweging scherper: kiezen voor één grote aanbieder en profiteren van diepe integratie, of investeren in een opzet waarin u van model kunt wisselen, wat meer werk kost maar afhankelijkheid beperkt."
+    },
+    {
+      "key": "werk",
+      "title": "Werk",
+      "script": "Dan werk en de arbeidsmarkt. Uit onderzoek van RaboResearch onder ruim dertienhonderd Nederlandse bedrijven blijkt dat zeventig procent AI gebruikt. Van die bedrijven verwacht vierentwintig procent de komende drie jaar meer personeel door AI. Negen procent verwacht minder. Managers verwachten het banenverlies vooral bij junioren. Hoogleraar Henk Volberda van de UvA waarschuwt dat AI de eerste treden van de carrièreladder kan wegnemen.\n\nDe Europese Centrale Bank publiceerde vrijdag een peiling onder werkenden in elf eurolanden. Vierenveertig procent gebruikt AI minstens wekelijks op het werk, ongeveer achttien procent dagelijks. Wie geen tijdwinst haalt, noemt vaak het controleren en verbeteren van AI-uitvoer.\n\nVoor werkgevers is de les dubbel. Wie nu geen leerplekken voor junioren organiseert, heeft over vijf jaar geen ervaren medewerkers. Voor het onderwijs betekent het dat stages en eerste banen minder vanzelf leren, en dat opleidingen dat gat deels moeten vullen."
+    },
+    {
+      "key": "kansen",
+      "title": "Kansen",
+      "script": "Tot slot: de kansen. Voor opleiders en hr-adviseurs ligt er een kans in juniorprogramma's waarin AI een vast onderdeel is. Bedrijven verwachten minder instapwerk, maar hebben nog steeds nieuwe mensen nodig. Een traject waarin junioren leren AI-uitvoer te controleren en te verbeteren, sluit aan bij wat de ECB als knelpunt noemt.\n\nVoor ICT-adviseurs in het mkb ligt er een kans in rekenkracht. Via de Nederlandse AI-fabriek kunnen bedrijven nu al toegang krijgen tot Europese supercomputers. Veel mkb-bedrijven weten dat niet. Een adviseur die helpt met de aanvraag en het opzetten van een eerste project, levert snel waarde, juist omdat de machine in Groningen pas in 2027 komt."
+    }
+  ],
+  "outro": "Dat was AI in een paar minuten, met het nieuws van vrijdag tot en met zondag. Wij wensen u een goede week. Morgen om acht uur weer.",
+  "items": [
+    {
+      "section": "nl",
+      "headline": "Kabinet schuift 40,2 miljoen euro voor AI-fabriek Groningen door naar 2027",
+      "takeaway": "De supercomputer komt later, maar bedrijven kunnen via de AI-fabriek nu al Europese rekenkracht aanvragen. Een start-up hoeft niet op Groningen te wachten.",
+      "source_name": "AI Wereld",
+      "source_url": "https://aiwereld.nl/nieuws/groningen-ai-fabriek-supercomputer-begroting"
+    },
+    {
+      "section": "nl",
+      "headline": "Catharina Ziekenhuis test AI die onverwachte IC-opname voorspelt",
+      "takeaway": "Het model kijkt eerst stil mee; artsen beoordelen de signalen achteraf. Een bruikbare aanpak voor andere ziekenhuizen: eerst meten, dan pas inzetten.",
+      "source_name": "AI Wereld",
+      "source_url": "https://aiwereld.nl/nieuws/catharina-ziekenhuis-ai-onverwachte-ic-opname-aam"
+    },
+    {
+      "section": "wereld",
+      "headline": "Wallonië legt bouw Google-datacenter in Farciennes stil",
+      "takeaway": "Dilemma voor gemeenten en provincies: datacenters toelaten voor werk en digitale autonomie, of strenge water- en stroomeisen stellen en investeringen zien vertrekken.",
+      "source_name": "AI Wereld / AFP",
+      "source_url": "https://aiwereld.nl/nieuws/google-datacenter-farciennes-bouwstop-koelwater"
+    },
+    {
+      "section": "wereld",
+      "headline": "OpenAI dient tegenclaim in tegen Apple",
+      "takeaway": "Dilemma voor organisaties die AI inbouwen: één grote aanbieder met diepe integratie, of een opzet waarin u van model kunt wisselen, met meer werk maar minder afhankelijkheid.",
+      "source_name": "AI Wereld",
+      "source_url": "https://aiwereld.nl/nieuws/goedemorgen-ai-asml-openai-apple-29-november-2026"
+    },
+    {
+      "section": "werk",
+      "headline": "RaboResearch: kwart van AI-gebruikende bedrijven verwacht meer personeel",
+      "takeaway": "24 procent verwacht meer, 9 procent minder personeel door AI. Het verlies valt vooral bij junioren: werkgevers moeten leerplekken bewust organiseren.",
+      "source_name": "Accountancy Vanmorgen",
+      "source_url": "https://www.accountancyvanmorgen.nl/2026/11/24/ai-verandert-de-arbeidsmarkt-maar-leidt-nog-niet-tot-meer-innovatie"
+    },
+    {
+      "section": "werk",
+      "headline": "ECB: 44 procent van werkenden in eurozone gebruikt wekelijks AI",
+      "takeaway": "Ongeveer 18 procent gebruikt AI dagelijks. Controleren en verbeteren van AI-uitvoer is een veelgenoemde reden dat tijdwinst uitblijft.",
+      "source_name": "AI Wereld / ECB",
+      "source_url": "https://aiwereld.nl/nieuws/ecb-onderzoek-ai-gebruik-werkenden-eurozone"
+    },
+    {
+      "section": "kansen",
+      "headline": "Juniorprogramma's met AI als vast onderdeel",
+      "takeaway": "Opleiders en hr-adviseurs kunnen trajecten bieden waarin junioren leren AI-uitvoer te controleren en te verbeteren.",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "section": "kansen",
+      "headline": "Mkb helpen met toegang tot Europese rekenkracht",
+      "takeaway": "ICT-adviseurs kunnen mkb-bedrijven begeleiden bij een aanvraag via de Nederlandse AI-fabriek, nu de Groningse machine pas in 2027 komt.",
+      "source_name": "",
+      "source_url": ""
+    }
+  ]
+}
