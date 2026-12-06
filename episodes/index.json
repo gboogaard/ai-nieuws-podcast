@@ -1,6 +1,123 @@
 {
-  "updated": "2026-11-30T06:29:20+00:00",
+  "updated": "2026-12-06T07:52:08+00:00",
   "episodes": [
+    {
+      "id": "2026-12-06",
+      "date": "2026-12-06",
+      "title": "Weekoverzicht: AI wordt krachtiger, de roep om controle ook",
+      "summary": "De week waarin de NSA alarm sloeg over versleuteling, Anthropic zijn volgende model uitstelde en Huang smokkel van Nvidia-chips erkende. Plus: Claude op de Apple Watch en de agenda voor volgende week.",
+      "duration": 312,
+      "audio": null,
+      "chapters": [
+        {
+          "key": "week",
+          "title": "De week",
+          "start": 0
+        },
+        {
+          "key": "trend",
+          "title": "Rode draad",
+          "start": 147
+        },
+        {
+          "key": "uitproberen",
+          "title": "Probeer zelf",
+          "start": 225
+        },
+        {
+          "key": "vooruit",
+          "title": "Volgende week",
+          "start": 269
+        }
+      ],
+      "items": [
+        {
+          "section": "week",
+          "headline": "NSA wil snelle overstap op quantumbestendige versleuteling na AI-ontdekkingen",
+          "takeaway": "Anthropic-modellen vonden een theoretische methode om versleuteling aan te vallen; techbedrijven steunen de oproep. Geen directe dreiging, maar 'nu verzamelen, later ontcijferen' maakt haast nodig.",
+          "source_name": "PBS / AP",
+          "source_url": "https://pbs.org/newshour/nation/tech-companies-back-u-s-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount"
+        },
+        {
+          "section": "week",
+          "headline": "Anthropic stelt training volgend model uit tot januari",
+          "takeaway": "Minstens zes weken uitstel voor beveiliging en controle. Amodei wil een wettelijke wachttijd van 60 tot 90 dagen.",
+          "source_name": "Decrypt",
+          "source_url": "https://decrypt.co/384274/anthropic-delays-next-ai-models-training-puts-speed-limit-self-improving-ai"
+        },
+        {
+          "section": "week",
+          "headline": "Huang erkent in Senaat: computers met Nvidia-chips worden naar China gesmokkeld",
+          "takeaway": "Nvidia verplicht klanten tot software die chips volgt; exportcontrole schuift op tot bij de klant.",
+          "source_name": "The Next Web",
+          "source_url": "https://thenextweb.com/news/jensen-huang-senate-testimony-nvidia-chip-smuggling"
+        },
+        {
+          "section": "week",
+          "headline": "Europees open taalmodel Prelude 9B uit, met SURF en TU Eindhoven",
+          "takeaway": "Apache 2.0, zelf te draaien, maar nog een basismodel dat verder getraind moet worden.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/openeurollm-prelude-9b-europees-taalmodel-surf-tu-eindhoven"
+        },
+        {
+          "section": "week",
+          "headline": "CBS: 54 procent van Nederlanders gebruikt generatieve AI",
+          "takeaway": "Sterkste groei bij 55- tot 65-jarigen: van 26 naar 43 procent.",
+          "source_name": "AI Wereld / CBS",
+          "source_url": "https://aiwereld.nl/nieuws/cbs-ai-gebruik-55-tot-65-jaar-nederland-2026"
+        },
+        {
+          "section": "trend",
+          "headline": "MI6-chef wil internationale afspraken over AI-tests en incidentmeldingen",
+          "takeaway": "Ook met China. Past in een week waarin de roep om controle over krachtige AI overal klonk.",
+          "source_name": "NOS",
+          "source_url": "https://nos.nl/artikel/2642478-mi6-wereld-moet-zich-voorbereiden-op-complexe-cyberverstoringen-door-ai"
+        },
+        {
+          "section": "trend",
+          "headline": "Hitlijsten weren muziek die vooral door AI is gemaakt",
+          "takeaway": "Nieuw NVPI-reglement voor Single en Album Top 100, ingegaan op 1 december.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/ai-muziek-nvpi-dutch-charts-single-album-top-100"
+        },
+        {
+          "section": "trend",
+          "headline": "Cloudflare vervroegt overstap op quantumbestendige beveiliging naar 2027",
+          "takeaway": "Organisaties doen er goed aan nu te inventariseren welke systemen welke versleuteling gebruiken.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/beursweek-ai-aandelen-anthropic-cloudflare-sandisk-nvidia-c3-ai-4-december-2026"
+        },
+        {
+          "section": "uitproberen",
+          "headline": "Claude op de Apple Watch",
+          "takeaway": "Op alle abonnementen, ook gratis. Werk de iPhone-app bij en open Claude op het horloge. Enterprise: standaard uit. Geen vertrouwelijke gegevens inspreken.",
+          "source_name": "Anthropic",
+          "source_url": "https://claude.com/changelog/claude-comes-to-apple-watch"
+        },
+        {
+          "section": "vooruit",
+          "headline": "Tweede Kamer: rondetafel sociale media en kinderrechten (9 dec) en debat digitale autonomie (10 dec)",
+          "takeaway": "Commissie Digitale Zaken.",
+          "source_name": "Tweede Kamer",
+          "source_url": "https://www.tweedekamer.nl/kamerleden_en_commissies/commissies/diza"
+        },
+        {
+          "section": "vooruit",
+          "headline": "Broadcom en Adobe presenteren kwartaalcijfers op 9 december",
+          "takeaway": "Graadmeter voor de vraag naar AI-chips en AI-software.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/beursagenda-broadcom-adobe-ciena-ai-aandelen-9-10-december-2026"
+        },
+        {
+          "section": "vooruit",
+          "headline": "Slimme brillen van Google vanaf 10 december in de winkel in VS en Zuid-Korea",
+          "takeaway": "Nog geen Europese datum.",
+          "source_name": "DataCamp",
+          "source_url": "https://www.datacamp.com/nl/blog/gemini-4-live-translate"
+        }
+      ],
+      "transcript": "Goedemorgen. Het is zondag 6 december. Dit is het weekoverzicht van AI in een paar minuten. De rode draad van deze week: AI wordt zo krachtig dat bedrijven, overheden en inlichtingendiensten op de rem trappen en om controle vragen.\n\nEerst de week in vijf berichten.\n\nHet eerste bericht gaat over beveiliging. De Amerikaanse inlichtingendienst NSA riep woensdag beheerders van gevoelige overheidssystemen op om snel over te stappen op versleuteling die bestand is tegen quantumcomputers. Aanleiding zijn ontdekkingen van AI-bedrijven. Anthropic meldt dat zijn modellen een nieuwe theoretische methode vonden om de wiskunde achter versleuteling te kraken. Volgens Anthropic is die methode nu niet bruikbaar voor echte aanvallen. OpenAI, Google, Microsoft, Apple en andere bedrijven steunen de oproep, meldt persbureau AP. De Amerikaanse en Britse overheid zien geen directe, brede dreiging. Wel verzamelen aanvallers nu al versleutelde gegevens om die later te ontcijferen.\n\nHet tweede bericht: Anthropic stelt de training van zijn volgende grote model uit tot januari. Dat is minstens zes weken later dan gepland. Topman Dario Amodei wil eerst de beveiliging en de controle over het model verbeteren. Hij pleit voor een wettelijke wachttijd van zestig tot negentig dagen voordat een nieuw model mag meehelpen aan onderzoek naar het volgende, meldt Decrypt.\n\nTen derde Nvidia. Topman Jensen Huang zei donderdag onder ede in de Amerikaanse Senaat dat hij denkt dat computers met Nvidia-chips naar China worden gesmokkeld. Volgens hem kan geen enkel bedrijf dat alleen tegenhouden. Nvidia verplicht klanten nu software te gebruiken die de chips volgt, meldt The Next Web.\n\nDan Nederland. Het Europese project OpenEuroLLM bracht vrijdag Prelude 9B uit, een open taalmodel dat organisaties zelf kunnen draaien. SURF en de TU Eindhoven doen mee. Het model mag ook zakelijk worden gebruikt. Het is nog een basismodel: wie er een assistent van wil maken, moet het eerst zelf verder trainen, meldt AI Wereld.\n\nTot slot cijfers van het CBS. Bijna vierenvijftig procent van de Nederlanders van twaalf jaar en ouder gebruikte dit jaar generatieve AI. Vorig jaar was dat eenenveertig procent. De sterkste groei zit bij mensen van vijfenvijftig tot vijfenzestig jaar: van zesentwintig naar drieënveertig procent. AI is dus niet langer vooral iets van jonge collega's.\n\nDan de rode draad.\n\nDeze week ging het steeds over één vraag: houden mensen de controle over AI die snel krachtiger wordt? Anthropic remt zichzelf af. De NSA en grote techbedrijven maken haast met nieuwe versleuteling. En zaterdag waarschuwde de chef van de Britse inlichtingendienst MI6, Blaise Metreweli, voor grootschalige cyberverstoringen door AI. Zij wil internationale afspraken over veiligheidstests, het melden van incidenten en directe lijnen tussen landen, ook met China, meldt de NOS. Ook de muziekwereld trekt een grens. Sinds 1 december komen nummers die vooral door AI zijn gemaakt niet meer in de Single Top 100 en de Album Top 100.\n\nWat betekent dat de komende maanden? Voor organisaties: zet versleuteling op de agenda. De Europese Unie wil systemen met een hoog risico uiterlijk eind 2030 beschermd hebben. Cloudflare wil zijn eigen overstap al in 2027 afronden. Een eerste stap is een overzicht van welke systemen welke versleuteling gebruiken. Voor werk: menselijk toezicht wordt een vak. Wie AI-uitvoer kan controleren en kan uitleggen waarom een systeem iets deed, wordt waardevoller. En voor het onderwijs: ict-opleidingen doen er goed aan quantumbestendige beveiliging en toezicht op AI nu in het lesprogramma op te nemen.\n\nProbeer dit zelf.\n\nSinds 1 december is Claude beschikbaar op de Apple Watch. U praat dan via uw pols met de AI-assistent van Anthropic. Dat kan op alle abonnementen, ook het gratis abonnement. Zo begint u. Werk de Claude-app op uw iPhone bij. Open daarna Claude op uw horloge, met de telefoon in de buurt. Ziet u de app niet, installeer hem dan via de Watch-app op uw iPhone. Probeer onderweg een korte vraag, bijvoorbeeld: geef me drie vragen om mijn overleg van morgen voor te bereiden. Let op twee dingen. Bij zakelijke Enterprise-accounts staat de functie standaard uit; een beheerder moet hem aanzetten. En behandel het horloge als de gewone app: spreek geen vertrouwelijke gegevens van klanten of personeel in.\n\nTot slot: wat staat er volgende week op de agenda?\n\nWoensdag 9 december houdt de Tweede Kamer een rondetafelgesprek over sociale media en kinderrechten. Donderdag 10 december volgt het commissiedebat over digitale autonomie. Woensdagavond presenteren chipmaker Broadcom en softwarebedrijf Adobe hun kwartaalcijfers. Die laten zien of de vraag naar AI-chips en AI-software doorzet. En op donderdag 10 december komen de slimme brillen van Google in de winkel, voorlopig alleen in de Verenigde Staten en Zuid-Korea. Een Europese datum is nog niet bekend.\n\nDat was het weekoverzicht van AI in een paar minuten. Morgen om acht uur weer het dagelijkse bulletin. Wij wensen u een goede week."
+    },
     {
       "id": "2026-11-30",
       "date": "2026-11-30",
