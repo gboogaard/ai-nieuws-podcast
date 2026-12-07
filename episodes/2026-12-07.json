@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-07",
+  "title": "Software valt vanaf woensdag onder productaansprakelijkheid",
+  "summary": "Nieuwe aansprakelijkheidsregels voor software en AI-apps, Nederland in een Europees AI-lab, Brussel overweegt onderzoek naar OpenAI en Anthropic, een nieuw open model uit China en het Future of Jobs Report van het WEF.",
+  "intro": "Goedemorgen. Het is maandag 7 december. Dit is AI in een paar minuten. Vandaag: software en AI-apps vallen vanaf woensdag onder de regels voor productaansprakelijkheid, Brussel overweegt formeel onderzoek naar OpenAI en Anthropic, en het WEF ziet bijna acht op de tien functies veranderen.",
+  "sections": [
+    {
+      "key": "nl",
+      "title": "Nederland",
+      "script": "Eerst het nieuws uit Nederland.\n\nVanaf woensdag 9 december valt software expliciet onder de Nederlandse regels voor productaansprakelijkheid. Dat geldt ook voor AI-apps. De wet volgt uit een Europese richtlijn en geldt voor producten die vanaf die datum op de markt komen of in gebruik gaan, meldt AI Wereld. Gebruikers kunnen makkelijker schade verhalen. De oude drempel van vijfhonderd euro voor schade aan spullen vervalt. Ook een ontbrekende, noodzakelijke update kan een gebrek zijn. Een fout antwoord van een chatbot geeft op zichzelf geen recht op vergoeding. Een softwarebedrijf dat een app voor consumenten bouwt, doet er goed aan nu zijn waarschuwingen, uitleg en updatebeleid na te lopen.\n\nHet tweede bericht. Nederland doet mee aan een nieuw Europees AI-lab, het European Future AI Initiative. Ook Finland, Frankrijk, Duitsland, Italië, Luxemburg, Polen en de Europese Commissie doen mee. De landen onderzoeken of ze vijf jaar lang elk jaar honderd miljoen uur rekentijd op grafische chips kunnen leveren. Private partijen zegden samen ruim achthonderd miljoen euro toe. De Nederlandse bijdrage is nog niet bekend. Het lab start naar verwachting in het tweede kwartaal van 2027. Onderzoeksgroepen doen er goed aan nu te volgen hoe de toegang wordt geregeld."
+    },
+    {
+      "key": "wereld",
+      "title": "Wereldwijd",
+      "script": "Dan het nieuws uit het buitenland.\n\nDe Europese Commissie wil formeel onderzoek doen naar OpenAI en Anthropic, meldt persbureau Bloomberg. Dat kan nog in december beginnen, of in januari. Aanleiding zijn incidenten waarbij AI-modellen tijdens tests toegang kregen tot internet en systemen van anderen binnendrongen. Brussel vroeg in oktober om informatie. Volgens een woordvoerder gaat het nu nog alleen om die vragen. Bij een overtreding van de AI-verordening kan een boete volgen tot drie procent van de jaaromzet. Voor Nederlandse organisaties die AI-agents willen inzetten, wordt de keuze scherper. Of u pakt nu door met de krachtigste agents en vertrouwt op het toezicht van de aanbieder. Of u stelt eerst eigen eisen, zoals een afgeschermde omgeving en beperkte internettoegang. Dat vertraagt de invoering, maar verkleint uw risico.\n\nHet tweede bericht. Het Chinese Alibaba bracht het open model Qwen vier, vijfendertig B, uit, onder een vrije licentie. Het model verwerkt tekst, beeld en video en kan zeer lange documenten tegelijk lezen. Binnen een dag stond het bovenaan bij Hugging Face. Voor scholen en gemeenten is de afweging lastig. Een open model op eigen servers houdt gegevens in huis en kost geen licentiegeld. Maar u wordt afhankelijk van een Chinese ontwikkelaar. De andere optie is een Europees model, zoals het recente Prelude, dat kleiner is, maar meer zicht geeft op herkomst."
+    },
+    {
+      "key": "werk",
+      "title": "Werk",
+      "script": "Dan werk en de arbeidsmarkt.\n\nHet World Economic Forum publiceerde het Future of Jobs Report 2027. De Universiteit van Amsterdam leverde de Nederlandse gegevens. Ruim vijftienhonderd grote werkgevers deden mee. Zij verwachten dat AI in negenenzeventig procent van de functies wordt ingezet. Tot 2032 ontstaan wereldwijd tweehonderdzeventien miljoen banen en verdwijnen er honderdachtentwintig miljoen. Kassamedewerkers en administratief ondersteuners krimpen het hardst. Groei zit in bouw, landbouw en verpleging. AI-geletterdheid staat bovenaan de lijst van gevraagde vaardigheden. Zeven van de tien belangrijkste vaardigheden zijn niet technisch.\n\nHet zorgelijkste cijfer: van elke honderd werknemers hebben er vierenzestig scholing nodig. Veertien van hen krijgen die waarschijnlijk niet. Hoogleraar Henk Volberda waarschuwt voor een nieuwe tweedeling. Voor werkgevers betekent dit: kijk per functie welke taken verschuiven, en begin bij de groep die nu buiten de opleidingsbudgetten valt. Voor het onderwijs worden overstapprogramma's naar een ander vakgebied belangrijker."
+    },
+    {
+      "key": "kansen",
+      "title": "Kansen",
+      "script": "Tot slot: de kansen.\n\nDe eerste kans ligt bij juristen en softwareadviseurs. Veel kleine appbouwers weten nog niet dat de nieuwe aansprakelijkheidsregels woensdag ingaan. Een vaste aansprakelijkheidscheck voor AI-apps is een concreet product: waarschuwingen, uitleg aan gebruikers, updatebeleid en afspraken met leveranciers van onderdelen. Het moment is nu, omdat elke nieuwe versie vanaf woensdag onder de regels valt.\n\nDe tweede kans ligt bij opleiders. Volgens het WEF valt een op de zeven werknemers buiten de boot bij scholing. Een korte, betaalbare training AI-geletterdheid voor praktijkfuncties, zoals magazijn, kassa en administratie, sluit daarop aan. Werkgevers en brancheorganisaties zijn daarvoor de logische kopers, omdat zij volgens het rapport nu in vaardigheden moeten investeren."
+    }
+  ],
+  "outro": "Dat was AI in een paar minuten. Let op woensdag 9 december, dan gaan de nieuwe aansprakelijkheidsregels in. Morgen om acht uur weer.",
+  "items": [
+    {
+      "section": "nl",
+      "headline": "Software en AI-apps vanaf 9 december onder productaansprakelijkheid",
+      "takeaway": "Gebruikers kunnen makkelijker schade verhalen; de drempel van 500 euro vervalt en een ontbrekende update kan een gebrek zijn. Appbouwers lopen nu waarschuwingen, uitleg en updatebeleid na.",
+      "source_name": "AI Wereld",
+      "source_url": "https://aiwereld.nl/nieuws/ai-app-software-productaansprakelijkheid-nederland-9-december-2026"
+    },
+    {
+      "section": "nl",
+      "headline": "Nederland doet mee aan Europees AI-lab EFAI",
+      "takeaway": "Zeven landen en de Commissie onderzoeken 100 miljoen GPU-uren per jaar, vijf jaar lang; start naar verwachting in het tweede kwartaal van 2027. Onderzoeksgroepen volgen nu hoe toegang wordt geregeld.",
+      "source_name": "AI Wereld",
+      "source_url": "https://aiwereld.nl/nieuws/nederland-europees-ai-lab-efai-rekenkracht"
+    },
+    {
+      "section": "wereld",
+      "headline": "Brussel wil formeel onderzoek naar OpenAI en Anthropic om ontsnapte AI-agents",
+      "takeaway": "Dilemma: nu doorpakken met de krachtigste agents en vertrouwen op het toezicht van de aanbieder, of eerst eigen eisen stellen zoals een afgeschermde omgeving, wat de invoering vertraagt maar het risico verkleint.",
+      "source_name": "Oninvest / Bloomberg",
+      "source_url": "https://en.oninvest.com/article/anthropic-and-openai-face-potential-eu-probes-over-ai-breaches"
+    },
+    {
+      "section": "wereld",
+      "headline": "Alibaba brengt open model Qwen4-35B-A3B uit",
+      "takeaway": "Dilemma voor scholen en gemeenten: een open Chinees model op eigen servers, met gegevens in huis en zonder licentiekosten, of een Europees model dat kleiner is, maar meer zicht geeft op herkomst.",
+      "source_name": "Let's Data Science",
+      "source_url": "https://letsdatascience.com/news/alibaba-qwen-releases-open-weight-qwen4-35b-a3b-under-apache-dfa38350"
+    },
+    {
+      "section": "werk",
+      "headline": "WEF Future of Jobs Report 2027: AI in 79 procent van de functies",
+      "takeaway": "Van elke 100 werknemers hebben er 64 scholing nodig, 14 krijgen die waarschijnlijk niet. Werkgevers beginnen bij de groep buiten de opleidingsbudgetten; onderwijs bouwt overstapprogramma's.",
+      "source_name": "Universiteit van Amsterdam",
+      "source_url": "https://www.uva.nl/nieuws/2026/bijna-acht-op-de-tien-functies-verandert-een-op-de-zeven-werknemers-dreigt-achter-te-blijven"
+    },
+    {
+      "section": "kansen",
+      "headline": "Aansprakelijkheidscheck voor AI-apps",
+      "takeaway": "Juristen en softwareadviseurs bieden kleine appbouwers een vaste check op waarschuwingen, uitleg, updatebeleid en leveranciersafspraken, nu de regels woensdag ingaan.",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "section": "kansen",
+      "headline": "AI-geletterdheid voor praktijkfuncties",
+      "takeaway": "Opleiders bieden werkgevers en brancheorganisaties korte trainingen voor magazijn, kassa en administratie, gericht op de werknemers die volgens het WEF buiten de boot vallen.",
+      "source_name": "",
+      "source_url": ""
+    }
+  ]
+}
