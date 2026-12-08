@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-08",
+  "title": "Microsoft zet Claude morgen standaard aan in zakelijke Copilot",
+  "summary": "Het kabinet presenteert een regieplan voor AI op school, Microsoft zet Claude standaard aan in Copilot en Amerikaanse cijfers tonen dat vooral startersbanen onder druk staan.",
+  "intro": "Goedemorgen. Het is dinsdag 8 december. Dit is AI in een paar minuten. Vandaag: het kabinet wil landelijke afspraken over AI op school, Microsoft zet morgen Claude standaard aan in zakelijke Copilot, en nieuwe cijfers laten zien dat vooral startersbanen onder druk staan.",
+  "sections": [
+    {
+      "key": "nl",
+      "title": "Nederland",
+      "script": "Staatssecretaris Tielen van Onderwijs heeft het Regieplan Digitalisering en AI in het funderend onderwijs gepresenteerd. Het plan is opgesteld met onder meer de PO-Raad, de VO-raad en Kennisnet. In de eerste drie maanden van 2027 wil het kabinet landelijke afspraken maken over leeftijdsgrenzen voor AI op school. Welke grenzen dat worden, is nog niet bekend. Wel komt er onderscheid tussen algemene chatbots zoals ChatGPT en AI die speciaal voor het onderwijs is gemaakt. Voor een publieke AI-voorziening is tot en met 2031 bijna zevenenveertig miljoen euro begroot. Scholen blijven zelf bepalen of en waarvoor ze AI inzetten. Voor een schoolbestuur betekent dit: breng nu in kaart welke chatbots leerlingen gebruiken. Dan kunt u straks snel aan de afspraken voldoen.\n\nDan datacenters. NH Nieuws en onderzoekscollectief Leitmotiv vonden in Noord-Holland zesentwintig plannen voor nieuwe datacenters en uitbreidingen, vooral in de Haarlemmermeer. Draaien ze allemaal zoals geraamd, dan vragen ze samen drie komma twee procent van het Nederlandse stroomverbruik, meldt AI Wereld. Het onderzoek laat niet zien hoeveel aansluitingen nog vrij zijn. Een bedrijf in de regio dat zelf wil uitbreiden, doet er goed aan netcapaciteit tijdig aan te vragen. Datacenters dingen mee naar dezelfde stroom."
+    },
+    {
+      "key": "wereld",
+      "title": "Wereldwijd",
+      "script": "Dan het nieuws uit het buitenland. Microsoft zet morgen, negen december, de AI-modellen van Anthropic standaard aan in Microsoft 365 Copilot. Dat geldt ook voor organisaties in de Europese Unie waarvan de beheerder nog geen eigen keuze heeft gemaakt, meldt Notebookcheck. Claude valt nu nog buiten de Europese databegrenzing van Microsoft. Het bedrijf brengt het model daarbinnen. Bestaande instellingen, zoals geen gebruikers of alleen bepaalde groepen, blijven staan. Voor Nederlandse organisaties en scholen met Copilot is de keuze acuut. Ze kunnen Claude laten aanstaan en medewerkers direct een extra model geven. Of ze passen vandaag de instelling aan en doen eerst een privacytoets, met als prijs dat medewerkers een paar weken minder mogelijkheden hebben.\n\nDan muziek. YouTube sluit muziek die volledig door AI is gemaakt uit van de uitbetalingen uit abonnementsinkomsten, meldt PPC Land. De wijziging wordt nu uitgerold. Aanbevelingen gaan menselijke muziek voorrang geven. Liedjes waarbij AI een grote rol speelde, krijgen een label. Artiesten krijgen een hulpmiddel dat AI-imitaties van hun zangstem opspoort. Over reclame-inkomsten zegt YouTube niets. Voor Nederlandse marketingbureaus en contentmakers wordt de keuze scherper. Blijven ze goedkope AI-muziek gebruiken, dan riskeren ze minder bereik en een label. Kiezen ze voor menselijke muzikanten en rechten, dan stijgen de productiekosten."
+    },
+    {
+      "key": "werk",
+      "title": "Werk",
+      "script": "Dan werk en de arbeidsmarkt. In de Verenigde Staten heeft een taskforce van senatoren uit beide partijen, bedrijven en universiteiten haar eindrapport over AI en werk gepresenteerd. Massale werkloosheid door AI is in de cijfers niet te zien. Ongeveer vijfenveertig procent van de werkenden gebruikt generatieve AI, maar voor slechts ruim zes procent van de werkuren. De eerste effecten zitten in het aannemen van mensen, niet in ontslagen.\n\nDat beeld past bij cijfers die Forbes op een rij zet. Volgens onderzoekers van Stanford ligt de werkgelegenheid voor tweeëntwintig- tot vijfentwintigjarigen in de meest blootgestelde beroepen ongeveer negentien procent lager dan verwacht. In een nieuwe enquête zegt negentien procent van de werkgevers minder starters aan te nemen sinds ze AI gebruiken. Tegelijk vreest de helft van die werkgevers binnen vijf tot tien jaar een tekort aan talent. Volgens PwC vragen startersfuncties die sterk door AI worden geraakt zeven keer vaker om vaardigheden op seniorniveau.\n\nDe taskforce adviseert onder meer betaalde instapprogramma's en persoonlijke leerrekeningen. Voor Nederlandse werkgevers is de les: wie nu minder junioren aanneemt, kweekt zelf het tekort van later. Voor het onderwijs betekent het dat studenten eerder moeten leren werken op het niveau dat vroeger pas na een paar jaar werd verwacht."
+    },
+    {
+      "key": "kansen",
+      "title": "Kansen",
+      "script": "Tot slot: de kansen. Voor IT-dienstverleners in het mkb ligt er deze week een kans in een snelle Copilot-check. Veel kleine organisaties weten niet dat Claude morgen standaard aangaat. Een controle van de beheerinstellingen, gecombineerd met een eenvoudig AI-gebruiksbeleid, is snel te leveren. En het opent het gesprek over bredere AI-begeleiding.\n\nEen tweede kans ligt in het basis- en voortgezet onderwijs. Schoolbesturen krijgen begin 2027 landelijke afspraken over AI en leeftijdsgrenzen. Adviseurs en trainers kunnen nu een inventarisatie aanbieden: welke AI-tools gebruiken leerlingen en docenten, en welke vallen straks onder algemene chatbots. Wie dat nu klaar heeft, staat vooraan als de afspraken er zijn."
+    }
+  ],
+  "outro": "Dat was AI in een paar minuten. Morgen om acht uur weer, dan met extra aandacht voor onderwijs en AI.",
+  "items": [
+    {
+      "section": "nl",
+      "headline": "Kabinet wil begin 2027 landelijke afspraken over leeftijdsgrenzen voor AI op school",
+      "takeaway": "Het Regieplan Digitalisering en AI begroot bijna 47 miljoen euro voor een publieke AI-voorziening tot 2031. Schoolbesturen doen er goed aan nu in kaart te brengen welke chatbots leerlingen gebruiken.",
+      "source_name": "RTV Focus Zwolle",
+      "source_url": "https://www.rtvfocuszwolle.nl/leeftijdsgrenzen-ai-school-chatgpt-2027/"
+    },
+    {
+      "section": "nl",
+      "headline": "26 datacenterplannen in Noord-Holland, samen 3,2 procent van de Nederlandse stroomvraag",
+      "takeaway": "Onderzoek van NH Nieuws en Leitmotiv. Bedrijven in de regio die willen uitbreiden, doen er goed aan netcapaciteit tijdig aan te vragen.",
+      "source_name": "AI Wereld / NH Nieuws",
+      "source_url": "https://aiwereld.nl/nieuws/goedemorgen-ai-8-december-2026-datacenters-ai-agents"
+    },
+    {
+      "section": "wereld",
+      "headline": "Microsoft zet Claude op 9 december standaard aan in Microsoft 365 Copilot, ook in de EU",
+      "takeaway": "Dilemma voor organisaties en scholen met Copilot: Claude laten aanstaan en direct een extra model bieden, of de instelling nu aanpassen en eerst een privacytoets doen, met tijdelijk minder mogelijkheden.",
+      "source_name": "Notebookcheck",
+      "source_url": "https://www.notebookcheck.com/Copilot-Claude-wird-in-Grossbritannien-Standard-in-der-EU-nicht.1449503.0.html"
+    },
+    {
+      "section": "wereld",
+      "headline": "YouTube stopt abonnementsuitbetalingen voor volledig AI-gemaakte muziek",
+      "takeaway": "Dilemma voor marketingbureaus en contentmakers: goedkope AI-muziek blijven gebruiken met risico op minder bereik en een label, of investeren in menselijke muzikanten tegen hogere productiekosten.",
+      "source_name": "PPC Land",
+      "source_url": "https://ppc.land/fully-ai-songs-lose-their-cut-of-youtube-subscription-money/"
+    },
+    {
+      "section": "werk",
+      "headline": "Amerikaanse taskforce: geen massale AI-werkloosheid, wel effect op aannemen",
+      "takeaway": "Ongeveer 45 procent van de werkenden gebruikt generatieve AI, voor ruim 6 procent van de werkuren. Advies: betaalde instapprogramma's en persoonlijke leerrekeningen.",
+      "source_name": "SCSP",
+      "source_url": "https://www.scsp.ai/2026/12/bipartisan-task-force-releases-final-report-on-ai-and-the-future-of-work-urging-cross-sector-action-within-24-months/"
+    },
+    {
+      "section": "werk",
+      "headline": "Startersbanen onder druk: werkgelegenheid jonge werkenden in AI-gevoelige beroepen 19 procent lager",
+      "takeaway": "Werkgevers die minder junioren aannemen, kweken het tekort van later; het onderwijs moet studenten eerder op hoger niveau laten werken.",
+      "source_name": "Forbes",
+      "source_url": "https://www.forbes.com/sites/sarahhernholm/2026/12/07/what-happens-when-ai-takes-over-entry-level-jobs/"
+    },
+    {
+      "section": "kansen",
+      "headline": "Copilot-check voor het mkb",
+      "takeaway": "IT-dienstverleners controleren deze week de Claude-instelling in Copilot en leveren er een eenvoudig AI-gebruiksbeleid bij.",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "section": "kansen",
+      "headline": "AI-inventarisatie voor schoolbesturen",
+      "takeaway": "Adviseurs en trainers helpen scholen in kaart brengen welke AI-tools in gebruik zijn, vooruitlopend op de landelijke afspraken begin 2027.",
+      "source_name": "",
+      "source_url": ""
+    }
+  ]
+}
