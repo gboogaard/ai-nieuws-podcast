@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-09",
+  "title": "AP waarschuwt voor tweedeling, UWV ziet minder werk door AI",
+  "summary": "De privacytoezichthouder ziet een dubbele ongelijkheid door AI en het UWV meet voor het eerst banenverlies. Verder: Microsoft wil verplichte overheidstests, techbedrijven willen uitwisselbare agents, en in de woensdag-editie onderwijs en jouw kansen.",
+  "intro": "Goedemorgen. Het is woensdag 9 december. Dit is AI in een paar minuten. Vandaag: de Autoriteit Persoonsgegevens waarschuwt voor een tweedeling door AI, het UWV ziet voor het eerst minder werk in klantenservice en marketing, en Microsoft vraagt om verplichte overheidstests voor de krachtigste modellen.",
+  "sections": [
+    {
+      "key": "nl",
+      "title": "Nederland",
+      "script": "De Autoriteit Persoonsgegevens waarschuwt voor een dubbele ongelijkheid door AI. Dat staat in haar nieuwe rapportage over AI en algoritmes. De eerste kloof loopt tussen mensen die AI goed kunnen gebruiken en mensen die dat niet kunnen. Jongeren en hoogopgeleiden gebruiken AI vaker. De tweede kloof ligt tussen wie met AI beslist en wie de gevolgen ervaart. Volgens de AP gebruikt een derde van de organisaties met tien of meer werknemers AI. De AP verwacht dat grote groepen mensen in 2027 een persoonlijke AI-agent gebruiken. De toezichthouder vraagt om een nationaal programma voor AI-kennis en wil dat er altijd een volwaardig menselijk alternatief blijft. Voor een gemeente betekent dit: een AI-chatbot op de website mag het loket of de telefoonlijn niet vervangen.\n\nDie persoonlijke agents zijn er inmiddels. Meta heeft zijn AI-agent Muse sinds maandag beschikbaar gemaakt in Nederland en de rest van de EU, meldt AI Wereld. Muse kan afspraken in uw agenda zetten, e-mail opstellen en formulieren op websites invullen. Hij werkt onder meer via WhatsApp. Volgens Meta vraagt Muse eerst toestemming voor aankopen of het versturen van e-mail. Een kleine webwinkel test dus best of zijn bestelformulier ook werkt voor een agent."
+    },
+    {
+      "key": "wereld",
+      "title": "Wereldwijd",
+      "script": "Dan het nieuws uit het buitenland.\n\nMicrosoft vraagt het Amerikaanse Congres om in de eerste helft van 2027 een AI-veiligheidswet aan te nemen. President Brad Smith wil verplichte overheidstests voor de krachtigste modellen. Bij grote risico's zou de overheid een lancering moeten kunnen uitstellen. Cloudaanbieders zouden klanten met uitzonderlijk veel rekenkracht moeten controleren, zoals banken hun klanten controleren. Volgens Smith wordt het risico op een ongeluk groter. Het Congres heeft nog niets besloten, meldt GeekWire. Voor Nederlandse organisaties die een AI-leverancier kiezen, wordt de afweging scherper. Kiezen voor de nieuwste Amerikaanse modellen levert de meeste functies op, maar een nieuw model kan straks later beschikbaar komen. Kiezen voor een Europese aanbieder onder de AI-verordening geeft meer voorspelbaarheid, maar vaak minder mogelijkheden.\n\nOpenAI, Microsoft, Nvidia en Notion willen dat AI-agents kennis van elkaar kunnen overnemen. In een open brief beloven ze standaarden waarmee gebruikers hun kennisbank, instructies en bestanden kunnen meenemen naar een andere agent. Gespreksgeschiedenis en geheugen vallen daar uitdrukkelijk buiten, meldt The Next Web. Anthropic heeft niet getekend. Een datum is er niet. Voor IT-afdelingen en schoolbesturen is de keuze nu: alle kennis in één platform onderbrengen en snel resultaat boeken, of extra tijd steken in het vastleggen van instructies in open formaten, zodat een overstap later minder kost."
+    },
+    {
+      "key": "werk",
+      "title": "Werk",
+      "script": "Dan werk en de arbeidsmarkt.\n\nHet UWV heeft voor het eerst gemeten hoeveel werk door AI verdwijnt. De conclusie: minder werk in de klantenservice, bij financieel analisten en controllers, in creatieve beroepen en bij reclame- en marketingspecialisten. Dat meldt de NOS. In klantenservice en reclame vragen meer mensen dan gemiddeld een WW-uitkering aan. Creatieve zzp'ers krijgen minder opdrachten. Van massawerkloosheid is geen sprake: mensen vinden meestal ander werk. Femke Cnossen van de Rijksuniversiteit Groningen wijst op een blinde vlek: starters vallen erbuiten.\n\nMeer AI betekent niet automatisch meer resultaat. In een proef van Anthropic kregen vierhonderd onderzoekers Claude Code. Zij begonnen veertien procent meer projecten, maar leverden niet duidelijk meer papers af. De knelpunten zaten in het vinden van data en in het schrijven.\n\nVoor werkgevers betekent dit twee dingen. Wie klantcontact automatiseert, moet medewerkers opleiden voor de lastige gesprekken die overblijven. En wie AI-tools uitrolt, moet ook de werkprocessen eromheen aanpassen."
+    },
+    {
+      "key": "onderwijs",
+      "title": "Onderwijs",
+      "script": "Dan onderwijs en AI.\n\nHogeschool Inholland, de Hogeschool van Amsterdam en ROC van Amsterdam-Flevoland hebben een AI-inclusiescan gelanceerd voor makers van lesmateriaal in mbo en hbo, meldt MBO-today. Het is een prompt die u in verschillende AI-assistenten kunt gebruiken. De scan kijkt naar zes thema's, waaronder toegankelijkheid, neurodiversiteit, stereotypering en meertaligheid. Hij signaleert en stelt vragen, maar past zelf niets aan. Menselijke controle blijft nodig. Dit raakt direct aan kansengelijkheid: materiaal dat beter aansluit bij de leefwereld van studenten, helpt juist de groepen die nu het vaakst afhaken. Het past ook bij de veranderende rol van de docent: minder zenden, meer ontwerpen en begeleiden. Voor docenten en begeleiders is het een snelle manier om eigen materiaal kritisch te bekijken.\n\nIn het Verenigd Koninkrijk heeft de reclametoezichthouder negen TikTok-advertenties verboden voor AI-studiehulpen. Influencers beloofden scholieren grote cijfersprongen, soms van de ene op de andere dag, zonder bewijs. De advertenties waren bovendien niet als reclame herkenbaar. Ook hier speelt kansengelijkheid. Scholieren zonder begeleiding thuis zijn het meest vatbaar voor zulke beloftes. Voor begeleiders in het mbo betekent dit: bespreek met studenten welke AI-hulp echt helpt bij leren, en welke vooral een abonnement verkoopt. AI-geletterdheid gaat dus ook over het herkennen van marketing."
+    },
+    {
+      "key": "kansen",
+      "title": "Kansen",
+      "script": "Tot slot: de kansen.\n\nDe eerste kans ligt bij IT-dienstverleners voor het mkb. De oproep tot uitwisselbare agents laat zien dat klanten straks willen kunnen wisselen. Een dienstverlener kan een contextdossier aanbieden: de kennisbank, werkafspraken en vaste instructies van een bedrijf, vastgelegd in open formaten. Zo blijft die kennis bruikbaar, welke assistent het bedrijf volgend jaar ook kiest.\n\nDe tweede kans ligt bij trainingsbureaus en welzijnsorganisaties. De AP wil een nationaal programma voor AI-kennis en ziet een groeiende groep die achterblijft. Bureaus die korte, praktische AI-basistrainingen ontwikkelen voor mensen met weinig digitale ervaring, kunnen die nu aanbieden aan gemeenten, bibliotheken en woningcorporaties. Begin met één module: hoe herken je een betrouwbaar AI-antwoord, en wanneer vraag je om een mens."
+    },
+    {
+      "key": "persoonlijk",
+      "title": "Kansen",
+      "script": "Tot slot, speciaal voor jou: jouw kansen deze week.\n\nDe eerste kans is als ondernemer. Het UWV meldt vandaag dat vooral eenvoudig klantenservicewerk en marketingwerk verdwijnen, terwijl medewerkers de moeilijke vragen overhouden. Met jouw achtergrond in B2B-sales en marketing kun je daar een training op bouwen: van routinevraag naar het lastige klantgesprek, voor klantenserviceteams in het mkb. Schrijf deze week een opzet van een dagdeel en een korte aanbiedingsmail, en stuur die naar vijf bedrijven met een eigen klantenservice. De investering is ongeveer acht uur. Eén betaalde sessie dekt die tijd ruim. De impact: je positioneert je op het moment dat werkgevers zoeken naar een antwoord op precies dit nieuws. Als je dit deze week niet oppakt, mis je deze kans omdat het UWV-rapport nu de aandacht heeft. Wie nu reageert, is er vroeg bij terwijl anderen nog afwachten.\n\nDe tweede kans is in je werk als I-coach. Test deze week de nieuwe AI-inclusiescan op een paar eigen begeleidingsmaterialen, zoals een stappenplan of een informatieblad voor studenten. Gebruik alleen materiaal zonder persoonsgegevens, dan blijft het AVG-proof. Maak er daarna een korte instructie van voor je team. Dat kost je ongeveer drie uur. Het levert per document tijdwinst op, omdat de scan in minuten laat zien waar het materiaal minder toegankelijk is. De impact is groter: begeleidingsmateriaal dat beter aansluit bij studenten met dyslexie, een andere moedertaal of minder digitale ervaring, plus een concreet en veilig voorbeeld van AI-geletterdheid. Als je dit deze week niet oppakt, mis je deze kans omdat SURF AI met eduGenAI in januari beschikbaar komt. Met een uitgeprobeerde toepassing op zak kunnen collega's daar meteen mee aan de slag, en de decembermaand wordt door de feestdagen kort."
+    }
+  ],
+  "outro": "Dat was AI in een paar minuten. Morgen om acht uur weer, met het laatste nieuws over AI in Nederland en daarbuiten.",
+  "items": [
+    {
+      "section": "nl",
+      "headline": "AP waarschuwt voor dubbele ongelijkheid door AI",
+      "takeaway": "Een derde van de organisaties met tien of meer werknemers gebruikt AI; de AP wil een nationaal programma voor AI-kennis en altijd een menselijk alternatief. Een gemeente mag het loket dus niet vervangen door een chatbot.",
+      "source_name": "Accountant.nl / Autoriteit Persoonsgegevens",
+      "source_url": "https://www.accountant.nl/nieuws/2026/12/ap-waarschuwt-voor-groeiende-maatschappelijke-ongelijkheid-door-ai"
+    },
+    {
+      "section": "nl",
+      "headline": "Meta-agent Muse nu beschikbaar in Nederland",
+      "takeaway": "Muse plant afspraken, schrijft e-mail en vult webformulieren in, onder meer via WhatsApp. Webwinkels doen er goed aan te testen of hun formulieren ook werken voor agents.",
+      "source_name": "AI Wereld",
+      "source_url": "https://aiwereld.nl/nieuws/meta-muse-ai-agent-nederland-beschikbaar-december-2026"
+    },
+    {
+      "section": "wereld",
+      "headline": "Microsoft wil verplichte overheidstests voor krachtigste AI",
+      "takeaway": "Dilemma voor Nederlandse organisaties: de nieuwste Amerikaanse modellen met de meeste functies, maar mogelijk vertraagde lanceringen, of een Europese aanbieder met meer voorspelbaarheid en minder mogelijkheden.",
+      "source_name": "GeekWire",
+      "source_url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+    },
+    {
+      "section": "wereld",
+      "headline": "OpenAI, Microsoft, Nvidia en Notion willen uitwisselbare agent-context",
+      "takeaway": "Dilemma voor IT-afdelingen en schoolbesturen: alles in één platform voor snel resultaat, of nu investeren in open formaten zodat een latere overstap minder kost. Geheugen valt buiten de afspraak.",
+      "source_name": "The Next Web",
+      "source_url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+    },
+    {
+      "section": "werk",
+      "headline": "UWV ziet minder werk in klantenservice, financiële functies en reclame door AI",
+      "takeaway": "Vijf beroepsgroepen hebben minder werk, maar er is geen massawerkloosheid. Starters vallen buiten het onderzoek. Werkgevers moeten medewerkers opleiden voor de complexe gesprekken die overblijven.",
+      "source_name": "NOS",
+      "source_url": "https://nos.nl/artikel/2642964-uwv-ziet-minder-werk-op-klantenservice-financiele-afdelingen-en-reclame-door-ai"
+    },
+    {
+      "section": "werk",
+      "headline": "Proef Anthropic: meer projecten, niet meer papers met Claude Code",
+      "takeaway": "Onderzoekers met toegang begonnen veertien procent meer projecten zonder duidelijk meer output. AI uitrollen vraagt ook om aangepaste werkprocessen.",
+      "source_name": "The Next Web",
+      "source_url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers"
+    },
+    {
+      "section": "onderwijs",
+      "headline": "AI-inclusiescan voor lesmateriaal in mbo en hbo",
+      "takeaway": "Een prompt van Inholland, HvA en ROC van Amsterdam-Flevoland toetst materiaal op zes thema's zoals toegankelijkheid en meertaligheid. Megatrends: kansengelijkheid en de docent als ontwerper en begeleider.",
+      "source_name": "MBO-today",
+      "source_url": "https://mbo-today.nl/nieuwe-ai-inclusiescan-daagt-makers-van-educatief-materiaal-uit-om-breder-te-kijken/"
+    },
+    {
+      "section": "onderwijs",
+      "headline": "Britse toezichthouder verbiedt negen TikTok-advertenties voor AI-studiehulpen",
+      "takeaway": "Onbewezen cijferbeloftes en niet herkenbaar als reclame. Megatrend: kansengelijkheid. AI-geletterdheid omvat ook het herkennen van marketing.",
+      "source_name": "UK Pulse",
+      "source_url": "https://ukpulse.co.uk/news/nine-tiktok-influencer-ads-for-ai-study-tools-banned-by-asa"
+    },
+    {
+      "section": "kansen",
+      "headline": "Contextdossier voor het mkb",
+      "takeaway": "IT-dienstverleners leggen kennisbank, werkafspraken en instructies van klanten vast in open formaten, zodat een overstap naar een andere AI-assistent geen kennis kost.",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "section": "kansen",
+      "headline": "AI-basistrainingen voor wie achterblijft",
+      "takeaway": "Trainingsbureaus en welzijnsorganisaties bieden gemeenten, bibliotheken en woningcorporaties korte praktische modules aan, in lijn met de oproep van de AP.",
+      "source_name": "",
+      "source_url": ""
+    },
+    {
+      "section": "persoonlijk",
+      "headline": "Training 'van routinevraag naar lastig klantgesprek' voor mkb-klantenservice",
+      "takeaway": "Acht uur voor opzet en aanbiedingsmail aan vijf bedrijven; één betaalde sessie dekt de investering. Voordeel van vroeg zijn nu het UWV-rapport de aandacht heeft.",
+      "source_name": "NOS",
+      "source_url": "https://nos.nl/artikel/2642964-uwv-ziet-minder-werk-op-klantenservice-financiele-afdelingen-en-reclame-door-ai"
+    },
+    {
+      "section": "persoonlijk",
+      "headline": "AI-inclusiescan testen op begeleidingsmateriaal",
+      "takeaway": "Drie uur werk met materiaal zonder persoonsgegevens; levert een veilig voorbeeld van AI-geletterdheid op, klaar voor de start van SURF AI in januari.",
+      "source_name": "MBO-today",
+      "source_url": "https://mbo-today.nl/nieuwe-ai-inclusiescan-daagt-makers-van-educatief-materiaal-uit-om-breder-te-kijken/"
+    }
+  ]
+}
