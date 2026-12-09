@@ -1,6 +1,133 @@
 {
-  "updated": "2026-12-08T06:44:51+00:00",
+  "updated": "2026-12-09T06:27:16+00:00",
   "episodes": [
+    {
+      "id": "2026-12-09",
+      "date": "2026-12-09",
+      "title": "AP waarschuwt voor tweedeling, UWV ziet minder werk door AI",
+      "summary": "De privacytoezichthouder ziet een dubbele ongelijkheid door AI en het UWV meet voor het eerst banenverlies. Verder: Microsoft wil verplichte overheidstests, techbedrijven willen uitwisselbare agents, en in de woensdag-editie onderwijs en jouw kansen.",
+      "duration": 489,
+      "audio": null,
+      "chapters": [
+        {
+          "key": "nl",
+          "title": "Nederland",
+          "start": 0
+        },
+        {
+          "key": "wereld",
+          "title": "Wereldwijd",
+          "start": 91
+        },
+        {
+          "key": "werk",
+          "title": "Werk",
+          "start": 179
+        },
+        {
+          "key": "onderwijs",
+          "title": "Onderwijs",
+          "start": 242
+        },
+        {
+          "key": "kansen",
+          "title": "Kansen",
+          "start": 326
+        },
+        {
+          "key": "persoonlijk",
+          "title": "Kansen",
+          "start": 376
+        }
+      ],
+      "items": [
+        {
+          "section": "nl",
+          "headline": "AP waarschuwt voor dubbele ongelijkheid door AI",
+          "takeaway": "Een derde van de organisaties met tien of meer werknemers gebruikt AI; de AP wil een nationaal programma voor AI-kennis en altijd een menselijk alternatief. Een gemeente mag het loket dus niet vervangen door een chatbot.",
+          "source_name": "Accountant.nl / Autoriteit Persoonsgegevens",
+          "source_url": "https://www.accountant.nl/nieuws/2026/12/ap-waarschuwt-voor-groeiende-maatschappelijke-ongelijkheid-door-ai"
+        },
+        {
+          "section": "nl",
+          "headline": "Meta-agent Muse nu beschikbaar in Nederland",
+          "takeaway": "Muse plant afspraken, schrijft e-mail en vult webformulieren in, onder meer via WhatsApp. Webwinkels doen er goed aan te testen of hun formulieren ook werken voor agents.",
+          "source_name": "AI Wereld",
+          "source_url": "https://aiwereld.nl/nieuws/meta-muse-ai-agent-nederland-beschikbaar-december-2026"
+        },
+        {
+          "section": "wereld",
+          "headline": "Microsoft wil verplichte overheidstests voor krachtigste AI",
+          "takeaway": "Dilemma voor Nederlandse organisaties: de nieuwste Amerikaanse modellen met de meeste functies, maar mogelijk vertraagde lanceringen, of een Europese aanbieder met meer voorspelbaarheid en minder mogelijkheden.",
+          "source_name": "GeekWire",
+          "source_url": "https://www.geekwire.com/2026/microsoft-calls-for-ai-safety-law-that-would-let-the-government-halt-dangerous-model-releases/"
+        },
+        {
+          "section": "wereld",
+          "headline": "OpenAI, Microsoft, Nvidia en Notion willen uitwisselbare agent-context",
+          "takeaway": "Dilemma voor IT-afdelingen en schoolbesturen: alles in één platform voor snel resultaat, of nu investeren in open formaten zodat een latere overstap minder kost. Geheugen valt buiten de afspraak.",
+          "source_name": "The Next Web",
+          "source_url": "https://thenextweb.com/news/interoperable-context-letter-ai-agent-memories-private"
+        },
+        {
+          "section": "werk",
+          "headline": "UWV ziet minder werk in klantenservice, financiële functies en reclame door AI",
+          "takeaway": "Vijf beroepsgroepen hebben minder werk, maar er is geen massawerkloosheid. Starters vallen buiten het onderzoek. Werkgevers moeten medewerkers opleiden voor de complexe gesprekken die overblijven.",
+          "source_name": "NOS",
+          "source_url": "https://nos.nl/artikel/2642964-uwv-ziet-minder-werk-op-klantenservice-financiele-afdelingen-en-reclame-door-ai"
+        },
+        {
+          "section": "werk",
+          "headline": "Proef Anthropic: meer projecten, niet meer papers met Claude Code",
+          "takeaway": "Onderzoekers met toegang begonnen veertien procent meer projecten zonder duidelijk meer output. AI uitrollen vraagt ook om aangepaste werkprocessen.",
+          "source_name": "The Next Web",
+          "source_url": "https://thenextweb.com/news/anthropic-claude-code-social-scientists-trial-projects-not-papers"
+        },
+        {
+          "section": "onderwijs",
+          "headline": "AI-inclusiescan voor lesmateriaal in mbo en hbo",
+          "takeaway": "Een prompt van Inholland, HvA en ROC van Amsterdam-Flevoland toetst materiaal op zes thema's zoals toegankelijkheid en meertaligheid. Megatrends: kansengelijkheid en de docent als ontwerper en begeleider.",
+          "source_name": "MBO-today",
+          "source_url": "https://mbo-today.nl/nieuwe-ai-inclusiescan-daagt-makers-van-educatief-materiaal-uit-om-breder-te-kijken/"
+        },
+        {
+          "section": "onderwijs",
+          "headline": "Britse toezichthouder verbiedt negen TikTok-advertenties voor AI-studiehulpen",
+          "takeaway": "Onbewezen cijferbeloftes en niet herkenbaar als reclame. Megatrend: kansengelijkheid. AI-geletterdheid omvat ook het herkennen van marketing.",
+          "source_name": "UK Pulse",
+          "source_url": "https://ukpulse.co.uk/news/nine-tiktok-influencer-ads-for-ai-study-tools-banned-by-asa"
+        },
+        {
+          "section": "kansen",
+          "headline": "Contextdossier voor het mkb",
+          "takeaway": "IT-dienstverleners leggen kennisbank, werkafspraken en instructies van klanten vast in open formaten, zodat een overstap naar een andere AI-assistent geen kennis kost.",
+          "source_name": "",
+          "source_url": ""
+        },
+        {
+          "section": "kansen",
+          "headline": "AI-basistrainingen voor wie achterblijft",
+          "takeaway": "Trainingsbureaus en welzijnsorganisaties bieden gemeenten, bibliotheken en woningcorporaties korte praktische modules aan, in lijn met de oproep van de AP.",
+          "source_name": "",
+          "source_url": ""
+        },
+        {
+          "section": "persoonlijk",
+          "headline": "Training 'van routinevraag naar lastig klantgesprek' voor mkb-klantenservice",
+          "takeaway": "Acht uur voor opzet en aanbiedingsmail aan vijf bedrijven; één betaalde sessie dekt de investering. Voordeel van vroeg zijn nu het UWV-rapport de aandacht heeft.",
+          "source_name": "NOS",
+          "source_url": "https://nos.nl/artikel/2642964-uwv-ziet-minder-werk-op-klantenservice-financiele-afdelingen-en-reclame-door-ai"
+        },
+        {
+          "section": "persoonlijk",
+          "headline": "AI-inclusiescan testen op begeleidingsmateriaal",
+          "takeaway": "Drie uur werk met materiaal zonder persoonsgegevens; levert een veilig voorbeeld van AI-geletterdheid op, klaar voor de start van SURF AI in januari.",
+          "source_name": "MBO-today",
+          "source_url": "https://mbo-today.nl/nieuwe-ai-inclusiescan-daagt-makers-van-educatief-materiaal-uit-om-breder-te-kijken/"
+        }
+      ],
+      "transcript": "Goedemorgen. Het is woensdag 9 december. Dit is AI in een paar minuten. Vandaag: de Autoriteit Persoonsgegevens waarschuwt voor een tweedeling door AI, het UWV ziet voor het eerst minder werk in klantenservice en marketing, en Microsoft vraagt om verplichte overheidstests voor de krachtigste modellen.\n\nDe Autoriteit Persoonsgegevens waarschuwt voor een dubbele ongelijkheid door AI. Dat staat in haar nieuwe rapportage over AI en algoritmes. De eerste kloof loopt tussen mensen die AI goed kunnen gebruiken en mensen die dat niet kunnen. Jongeren en hoogopgeleiden gebruiken AI vaker. De tweede kloof ligt tussen wie met AI beslist en wie de gevolgen ervaart. Volgens de AP gebruikt een derde van de organisaties met tien of meer werknemers AI. De AP verwacht dat grote groepen mensen in 2027 een persoonlijke AI-agent gebruiken. De toezichthouder vraagt om een nationaal programma voor AI-kennis en wil dat er altijd een volwaardig menselijk alternatief blijft. Voor een gemeente betekent dit: een AI-chatbot op de website mag het loket of de telefoonlijn niet vervangen.\n\nDie persoonlijke agents zijn er inmiddels. Meta heeft zijn AI-agent Muse sinds maandag beschikbaar gemaakt in Nederland en de rest van de EU, meldt AI Wereld. Muse kan afspraken in uw agenda zetten, e-mail opstellen en formulieren op websites invullen. Hij werkt onder meer via WhatsApp. Volgens Meta vraagt Muse eerst toestemming voor aankopen of het versturen van e-mail. Een kleine webwinkel test dus best of zijn bestelformulier ook werkt voor een agent.\n\nDan het nieuws uit het buitenland.\n\nMicrosoft vraagt het Amerikaanse Congres om in de eerste helft van 2027 een AI-veiligheidswet aan te nemen. President Brad Smith wil verplichte overheidstests voor de krachtigste modellen. Bij grote risico's zou de overheid een lancering moeten kunnen uitstellen. Cloudaanbieders zouden klanten met uitzonderlijk veel rekenkracht moeten controleren, zoals banken hun klanten controleren. Volgens Smith wordt het risico op een ongeluk groter. Het Congres heeft nog niets besloten, meldt GeekWire. Voor Nederlandse organisaties die een AI-leverancier kiezen, wordt de afweging scherper. Kiezen voor de nieuwste Amerikaanse modellen levert de meeste functies op, maar een nieuw model kan straks later beschikbaar komen. Kiezen voor een Europese aanbieder onder de AI-verordening geeft meer voorspelbaarheid, maar vaak minder mogelijkheden.\n\nOpenAI, Microsoft, Nvidia en Notion willen dat AI-agents kennis van elkaar kunnen overnemen. In een open brief beloven ze standaarden waarmee gebruikers hun kennisbank, instructies en bestanden kunnen meenemen naar een andere agent. Gespreksgeschiedenis en geheugen vallen daar uitdrukkelijk buiten, meldt The Next Web. Anthropic heeft niet getekend. Een datum is er niet. Voor IT-afdelingen en schoolbesturen is de keuze nu: alle kennis in één platform onderbrengen en snel resultaat boeken, of extra tijd steken in het vastleggen van instructies in open formaten, zodat een overstap later minder kost.\n\nDan werk en de arbeidsmarkt.\n\nHet UWV heeft voor het eerst gemeten hoeveel werk door AI verdwijnt. De conclusie: minder werk in de klantenservice, bij financieel analisten en controllers, in creatieve beroepen en bij reclame- en marketingspecialisten. Dat meldt de NOS. In klantenservice en reclame vragen meer mensen dan gemiddeld een WW-uitkering aan. Creatieve zzp'ers krijgen minder opdrachten. Van massawerkloosheid is geen sprake: mensen vinden meestal ander werk. Femke Cnossen van de Rijksuniversiteit Groningen wijst op een blinde vlek: starters vallen erbuiten.\n\nMeer AI betekent niet automatisch meer resultaat. In een proef van Anthropic kregen vierhonderd onderzoekers Claude Code. Zij begonnen veertien procent meer projecten, maar leverden niet duidelijk meer papers af. De knelpunten zaten in het vinden van data en in het schrijven.\n\nVoor werkgevers betekent dit twee dingen. Wie klantcontact automatiseert, moet medewerkers opleiden voor de lastige gesprekken die overblijven. En wie AI-tools uitrolt, moet ook de werkprocessen eromheen aanpassen.\n\nDan onderwijs en AI.\n\nHogeschool Inholland, de Hogeschool van Amsterdam en ROC van Amsterdam-Flevoland hebben een AI-inclusiescan gelanceerd voor makers van lesmateriaal in mbo en hbo, meldt MBO-today. Het is een prompt die u in verschillende AI-assistenten kunt gebruiken. De scan kijkt naar zes thema's, waaronder toegankelijkheid, neurodiversiteit, stereotypering en meertaligheid. Hij signaleert en stelt vragen, maar past zelf niets aan. Menselijke controle blijft nodig. Dit raakt direct aan kansengelijkheid: materiaal dat beter aansluit bij de leefwereld van studenten, helpt juist de groepen die nu het vaakst afhaken. Het past ook bij de veranderende rol van de docent: minder zenden, meer ontwerpen en begeleiden. Voor docenten en begeleiders is het een snelle manier om eigen materiaal kritisch te bekijken.\n\nIn het Verenigd Koninkrijk heeft de reclametoezichthouder negen TikTok-advertenties verboden voor AI-studiehulpen. Influencers beloofden scholieren grote cijfersprongen, soms van de ene op de andere dag, zonder bewijs. De advertenties waren bovendien niet als reclame herkenbaar. Ook hier speelt kansengelijkheid. Scholieren zonder begeleiding thuis zijn het meest vatbaar voor zulke beloftes. Voor begeleiders in het mbo betekent dit: bespreek met studenten welke AI-hulp echt helpt bij leren, en welke vooral een abonnement verkoopt. AI-geletterdheid gaat dus ook over het herkennen van marketing.\n\nTot slot: de kansen.\n\nDe eerste kans ligt bij IT-dienstverleners voor het mkb. De oproep tot uitwisselbare agents laat zien dat klanten straks willen kunnen wisselen. Een dienstverlener kan een contextdossier aanbieden: de kennisbank, werkafspraken en vaste instructies van een bedrijf, vastgelegd in open formaten. Zo blijft die kennis bruikbaar, welke assistent het bedrijf volgend jaar ook kiest.\n\nDe tweede kans ligt bij trainingsbureaus en welzijnsorganisaties. De AP wil een nationaal programma voor AI-kennis en ziet een groeiende groep die achterblijft. Bureaus die korte, praktische AI-basistrainingen ontwikkelen voor mensen met weinig digitale ervaring, kunnen die nu aanbieden aan gemeenten, bibliotheken en woningcorporaties. Begin met één module: hoe herken je een betrouwbaar AI-antwoord, en wanneer vraag je om een mens.\n\nTot slot, speciaal voor jou: jouw kansen deze week.\n\nDe eerste kans is als ondernemer. Het UWV meldt vandaag dat vooral eenvoudig klantenservicewerk en marketingwerk verdwijnen, terwijl medewerkers de moeilijke vragen overhouden. Met jouw achtergrond in B2B-sales en marketing kun je daar een training op bouwen: van routinevraag naar het lastige klantgesprek, voor klantenserviceteams in het mkb. Schrijf deze week een opzet van een dagdeel en een korte aanbiedingsmail, en stuur die naar vijf bedrijven met een eigen klantenservice. De investering is ongeveer acht uur. Eén betaalde sessie dekt die tijd ruim. De impact: je positioneert je op het moment dat werkgevers zoeken naar een antwoord op precies dit nieuws. Als je dit deze week niet oppakt, mis je deze kans omdat het UWV-rapport nu de aandacht heeft. Wie nu reageert, is er vroeg bij terwijl anderen nog afwachten.\n\nDe tweede kans is in je werk als I-coach. Test deze week de nieuwe AI-inclusiescan op een paar eigen begeleidingsmaterialen, zoals een stappenplan of een informatieblad voor studenten. Gebruik alleen materiaal zonder persoonsgegevens, dan blijft het AVG-proof. Maak er daarna een korte instructie van voor je team. Dat kost je ongeveer drie uur. Het levert per document tijdwinst op, omdat de scan in minuten laat zien waar het materiaal minder toegankelijk is. De impact is groter: begeleidingsmateriaal dat beter aansluit bij studenten met dyslexie, een andere moedertaal of minder digitale ervaring, plus een concreet en veilig voorbeeld van AI-geletterdheid. Als je dit deze week niet oppakt, mis je deze kans omdat SURF AI met eduGenAI in januari beschikbaar komt. Met een uitgeprobeerde toepassing op zak kunnen collega's daar meteen mee aan de slag, en de decembermaand wordt door de feestdagen kort.\n\nDat was AI in een paar minuten. Morgen om acht uur weer, met het laatste nieuws over AI in Nederland en daarbuiten."
+    },
     {
       "id": "2026-12-08",
       "date": "2026-12-08",
@@ -4392,97 +4519,6 @@
         }
       ],
       "transcript": "Goedemorgen. Het is zaterdag 10 oktober. Dit is AI in een paar minuten, in een speciale voorbeeldeditie met alle onderdelen. Vandaag: de privacytoezichthouder krijgt een eigen afdeling voor AI, Mistral daagt de Amerikaanse modellen uit, en een AI-collega met een eigen mailadres.\n\nDe Autoriteit Persoonsgegevens richt een eigen directie op voor toezicht op AI en algoritmes, meldt Telecompaper. De toezichthouder coördineert dat toezicht al sinds 2023. Met de nieuwe directie krijgt dat werk een vaste plek, ter voorbereiding op het markttoezicht dat de Europese AI-verordening straks vraagt. Samen met de Rijksinspectie Digitale Infrastructuur bouwt de AP ook aan een AI-zandbak: een beschermde testomgeving waarin bedrijven nieuwe AI-systemen onder toezicht kunnen uitproberen.\n\nWat betekent dit? Organisaties die AI inzetten voor beslissingen over mensen, zoals bij selectie of toewijzing, krijgen te maken met een toezichthouder die zich serieus aan het opbouwen is. Een gemeente of zorgaanbieder doet er goed aan nu al vast te leggen welke algoritmes zij gebruikt en waarom.\n\nIn Groningen verbieden zesendertig culturele instellingen bezoekers om AI-brillen te dragen, meldt NRC. Het gaat om brillen met kleine camera's bij de scharnieren. Onder meer het Groninger Museum en Eurosonic Noorderslag doen mee. Aanleiding waren incidenten in Rotterdam en Utrecht. De instellingen vragen de overheid om duidelijke regels. Een praktisch voorbeeld: ook scholen, zorginstellingen en werkgevers met spreekkamers kunnen nu al in hun huisregels opnemen of zulke brillen binnen zijn toegestaan.\n\nDan het nieuws uit het buitenland.\n\nHet Franse Mistral heeft een voorproefje gelanceerd van Large 4, een model met een biljoen parameters, meldt The Next Web. Het model is getraind en draait in Europese datacenters. Op 27 oktober komen de zogeheten open gewichten beschikbaar: dan kunnen organisaties het model ook op hun eigen servers draaien. Mistral haalde in september drie miljard euro op.\n\nVoor Nederlandse onderwijsinstellingen wordt de keuze daarmee scherper. Kiezen zij voor de krachtigste Amerikaanse modellen, met het risico dat de toegang of de voorwaarden van buitenaf veranderen? Of investeren zij in Europese modellen, binnen platforms zoals EduGenAI, en nemen zij op sommige taken iets minder prestaties voor lief? Die keuze ligt nu op het bord van bestuurders en ICT-afdelingen.\n\nGoogle kondigde deze week Gemini agent aan, een AI-collega voor op het werk. In de versie als collega krijgt de agent een eigen mailadres, een eigen agenda en een plek in het bedrijfsadresboek. Hij voert taken uit die uren of dagen duren, ook als uw laptop dicht is. De agent is nog in een besloten testfase. Over beschikbaarheid in Europa is niets bekend.\n\nHet dilemma voor Nederlandse organisaties: geef je zo'n agent toegang tot mail en dossiers, en win je veel tijd, maar leg je ook een grote hoeveelheid werkdata bij een Amerikaanse aanbieder? Of houd je de agent buiten gevoelige systemen, en beperk je de tijdwinst tot algemene taken?\n\nDan werk en de arbeidsmarkt.\n\nIn één week kondigden vijf grote bedrijven ontslagrondes aan, en steeds viel het woord AI. Een analyse van Het Laatste AI Nieuws laat zien dat maar één bedrijf zelf zegt dat AI werk vervangt: de Noorse bank DNB, waar ongeveer vierhonderd banen verdwijnen bij de afdeling technologie. Bij HubSpot zegt de topman juist dat de ontslagen niet door AI-efficiëntie komen. Bij Amazon en HSBC legden journalisten het verband, niet de bedrijven zelf.\n\nDe les voor werkgevers en werkenden: AI wordt vaak genoemd, maar is lang niet altijd de echte oorzaak. Voor wie strategisch kijkt, is de vraag niet of uw baan verdwijnt, maar welke taken binnen uw baan als eerste veranderen.\n\nTot slot het scenario van de week. Wat als over drie jaar in uw team een AI-collega meedraait, met een eigen mailadres, die de planning, de verslaglegging en de eerste reactie op vragen verzorgt? Het routinematige deel van uw werk verschuift dan naar die agent. Wat overblijft is het werk waarin mensen het verschil maken: gesprekken, afwegingen, en het bijsturen van de agent zelf. Er komt een nieuwe taak bij: de AI-collega aansturen en controleren. De vraag voor u: welke drie taken in uw week zouden als eerste naar zo'n agent gaan, en waar besteedt u die vrijgekomen tijd dan aan? Een kleine eerste stap: houd volgende week één dag bij welke taken u eigenlijk liever zou overdragen.\n\nDan onderwijs en AI.\n\nDe Tweede Kamer nam deze week twee moties aan over leerlingvolgsystemen, meldt de VOO. Systemen tonen nu soms al vanaf groep drie een verwacht niveau voor de middelbare school. Dat mag straks pas vanaf groep zeven. Ook moeten toetsen laten zien welke leerdoelen een leerling beheerst, in plaats van hoe die zich verhoudt tot anderen. De reden: een vroege voorspelling stuurt de verwachtingen van leraren en ouders, en kan verschillen in startpositie juist vergroten. Dit raakt direct aan kansengelijkheid. Hoe meer scholen met data en algoritmes werken, hoe belangrijker het wordt dat een voorspelling een kind niet vastzet.\n\nDe meldingen van cyberpesten met AI-nepbeelden zijn sterk gestegen, meldt Offlimits. Dit jaar kwamen er tot en met september al negenhonderdvijfenvijftig meldingen binnen, meer dan in heel vorig jaar. Ruim zeventien procent ging over gemanipuleerde beelden. Hier verandert de rol van de docent en mentor zichtbaar: minder kennisoverdracht, meer begeleiding van leerlingen in een digitale wereld.\n\nTot slot: OpenAI voegt in de Europese Unie een onzichtbaar watermerk toe aan teksten uit ChatGPT, vanwege de Europese AI-verordening. Leraren kunnen dat watermerk zelf niet controleren, en het is geen fraudedetector. Voor het onderwijs betekent dit dat toetsing verder moet verschuiven: van controleren of een tekst met AI is geschreven, naar opdrachten waarin het denkproces van de student zichtbaar wordt.\n\nTot slot: de kansen.\n\nEén. De AI-zandbak van de Autoriteit Persoonsgegevens en de Rijksinspectie is in opbouw. Voor start-ups die AI bouwen voor zorg, onderwijs of overheid ligt hier een kans: wie zijn product al onder toezicht heeft getest, heeft een sterk verhaal richting voorzichtige klanten.\n\nTwee. Mistral maakt Large 4 op 27 oktober vrij beschikbaar om zelf te draaien. Voor IT-dienstverleners ontstaat een markt voor het installeren en beheren van Europese modellen op eigen servers, voor organisaties die hun data niet buiten Europa willen laten gaan.\n\nTot slot, speciaal voor jou: jouw kansen deze week.\n\nDe eerste kans is er een als ondernemer. Het nieuws: de toezichthouder bouwt een eigen AI-directie op, OpenAI voegt watermerken toe vanwege de AI-verordening, en veel organisaties weten niet wat dit voor hen betekent. De actie: schrijf deze week een aanbod van één pagina voor een workshop AI-geletterdheid en veilig AI-gebruik, voor kleine onderwijsinstellingen en mkb. Je kunt het stoplichtmodel dat je al hebt ontwikkeld als basis gebruiken. De investering: ongeveer drie uur. De opbrengst: één betaalde workshop verdient die tijd al terug, en elk volgend traject is grotendeels hergebruik. De impact: je positioneert je op een onderwerp waarover organisaties verplicht moeten nadenken. Als je dit deze week niet oppakt, mis je deze kans omdat de overgangstermijn voor de transparantieregels op 2 december afloopt. Organisaties zoeken nu, in het najaar, naar hulp en scholingsbudget voor volgend jaar.\n\nDe tweede kans is voor je werk als I-coach. Het nieuws: het watermerk van OpenAI komt de komende weken bij alle Europese gebruikers, en het is geen fraudedetector. De actie: maak een korte uitleg voor je collega's, met drie punten: wat het watermerk is, wat het niet is, en waarom je een student nooit op basis van een AI-detector beschuldigt. De investering: één uur. De opbrengst: je voorkomt onterechte beschuldigingen en eindeloze discussies in de teams. De impact: collega's leren dat goede toetsing belangrijker is dan opsporen. Als je dit deze week niet oppakt, mis je deze kans omdat het nieuws nu rondgaat. Wie het eerst duidelijk uitlegt, bepaalt het beeld, voordat er misverstanden ontstaan en voordat de eerste trainingen op de locaties beginnen.\n\nDat was de voorbeeldeditie van AI in een paar minuten. Maandag om acht uur weer."
-    },
-    {
-      "id": "2026-10-09",
-      "date": "2026-10-09",
-      "title": "ABN AMRO adverteert in ChatGPT, OpenAI-omzet lager dan gedacht",
-      "summary": "ABN AMRO test advertenties in ChatGPT, Nederlanders willen strikte AI-regels en een Amsterdams bedrijf koppelt drones in Oekraïne. Internationaal: de omzet van OpenAI, dure adviezen van AI-winkelassistenten en nieuw beleid voor Claude.",
-      "duration": 282,
-      "audio": "audio/2026-10-09.mp3",
-      "chapters": [
-        {
-          "key": "nl",
-          "title": "Nederland",
-          "start": 0
-        },
-        {
-          "key": "wereld",
-          "title": "Wereldwijd",
-          "start": 115
-        },
-        {
-          "key": "kansen",
-          "title": "Kansen",
-          "start": 217
-        }
-      ],
-      "items": [
-        {
-          "section": "nl",
-          "headline": "ABN AMRO boekt eerste resultaten met advertenties in ChatGPT",
-          "takeaway": "Klanten oriënteren zich via AI-assistenten op financiële producten. Hypotheekadviseurs doen er goed aan te controleren wat AI-assistenten over hen zeggen.",
-          "source_name": "Dutch IT Channel",
-          "source_url": "https://www.dutchitchannel.nl/news/762044/abn-amro-boekt-eerste-successen-met-advertentiepilot-op-chatgpt"
-        },
-        {
-          "section": "nl",
-          "headline": "KPMG: 78 procent van de Nederlanders wil strikte AI-regels",
-          "takeaway": "Slechts 26 procent vertrouwt op openheid over AI en persoonsgegevens. Zorginstellingen die AI inzetten, leggen dat beter actief uit.",
-          "source_name": "Dutch IT Channel",
-          "source_url": "https://www.dutchitchannel.nl/news/762109/nederlanders-willen-actie-vanuit-eu-tegen-cyberdreigingen-en-strengere-ai-regels"
-        },
-        {
-          "section": "nl",
-          "headline": "Amsterdamse Intelic koppelt dronesystemen in Oekraïne, Defensie gunt 30 miljoen euro",
-          "takeaway": "Software die bestaande apparatuur van verschillende leveranciers verbindt, is een eigen markt, ook voor Nederlandse toeleveranciers.",
-          "source_name": "Defense News",
-          "source_url": "https://www.defensenews.com/industry/techwatch/2026/10/08/dutch-firm-uses-ai-to-help-drone-systems-talk-on-ukraines-battlefield/"
-        },
-        {
-          "section": "wereld",
-          "headline": "Jaaromzet OpenAI 50 miljard dollar, niet 70 miljard",
-          "takeaway": "Het verschil komt door de rekenmethode. Inkopers vergelijken AI-leveranciers het best op dezelfde maatstaf.",
-          "source_name": "Dutch IT Channel, via Financial Times",
-          "source_url": "https://www.dutchitchannel.nl/news/762245/openai-omzet-valt-20-miljard-dollar-lager-uit-door-boekhoudkundig-verschil"
-        },
-        {
-          "section": "wereld",
-          "headline": "AI-winkelassistenten raden rijke gebruikers duurdere opties aan",
-          "takeaway": "Acht van dertien modellen kozen duurder voor rijkere profielen. Een harde prijsgrens meegeven verkleint het verschil.",
-          "source_name": "Het Laatste AI Nieuws",
-          "source_url": "https://www.hetlaatsteainieuws.nl/nieuws/ai-shoppingassistent-duurder-voor-rijke-gebruikers"
-        },
-        {
-          "section": "wereld",
-          "headline": "Anthropic scherpt gebruiksbeleid Claude aan per 12 november",
-          "takeaway": "Nieuwe regels over nepaccounts, nepreviews, surveillance en hardware. Bouwers van Claude-toepassingen kunnen hun producten nu toetsen.",
-          "source_name": "Het Laatste AI Nieuws",
-          "source_url": "https://www.hetlaatsteainieuws.nl/nieuws/claude-gebruiksbeleid-wreed-gedrag-verboden"
-        },
-        {
-          "section": "kansen",
-          "headline": "Zichtbaarheid in AI-assistenten voor financiële dienstverleners",
-          "takeaway": "Marketingbureaus meten hoe klanten in AI-antwoorden verschijnen en passen content daarop aan.",
-          "source_name": "",
-          "source_url": ""
-        },
-        {
-          "section": "kansen",
-          "headline": "Begrijpelijke AI-verklaringen",
-          "takeaway": "Privacy- en complianceadviseurs helpen gemeenten, zorg en webshops uitleggen waar zij AI gebruiken.",
-          "source_name": "",
-          "source_url": ""
-        },
-        {
-          "section": "kansen",
-          "headline": "Controlelaag voor inkoop-agents",
-          "takeaway": "Softwarebedrijven bouwen modules die bestellingen van agents toetsen aan budget en prijsvergelijking.",
-          "source_name": "",
-          "source_url": ""
-        }
-      ],
-      "transcript": "Goedemorgen. Het is vrijdag 9 oktober. Dit is AI in 5. Vandaag: ABN AMRO adverteert in ChatGPT, de jaaromzet van OpenAI blijkt lager dan gedacht, en AI-winkelassistenten raden rijke gebruikers duurdere opties aan.\n\nABN AMRO adverteert als een van de eerste Europese banken in ChatGPT. Dat meldt Dutch IT Channel. Volgens de bank leverde de proef in de eerste tien dagen al hypotheekberekeningen en hypotheekgesprekken op. Consumenten vergelijken financiële producten steeds vaker via AI-assistenten, nog voordat ze een website bezoeken. De bank bereidt zich ook voor op digitale agents die namens klanten met banken praten. Voor een hypotheekadviseur betekent dit: controleer wat AI-assistenten nu over uw kantoor en tarieven zeggen.\n\nDan het vertrouwen van de burger. Achtenzeventig procent van de Nederlanders wil strikte regels voor het gebruik van AI en algoritmes door bedrijven en overheid. Dat blijkt uit het Privacy Marktonderzoek van KPMG. Slechts zesentwintig procent vertrouwt erop dat organisaties open zijn over AI en persoonsgegevens. Drieënzestig procent vertrouwt bij belangrijke beslissingen liever op mensen dan op AI. Een zorginstelling die AI inzet bij planning of triage, doet er dus goed aan dat actief en in begrijpelijke taal uit te leggen.\n\nTot slot het Amsterdamse softwarebedrijf Intelic. Zijn platform Nexus koppelt radars, camera's en drones van verschillende leveranciers in één systeem, meldt Defense News. Het wordt ingezet in Oekraïne om vijandelijke drones te herkennen en te onderscheppen. In de test nam een mens de laatste beslissing. Het ministerie van Defensie gaf Intelic een opdracht van dertig miljoen euro om de eigen luchtverdediging te verbeteren. Voor Nederlandse toeleveranciers in de maakindustrie laat dit zien dat software die bestaande apparatuur verbindt, een eigen markt is.\n\nDan het nieuws uit het buitenland. De jaaromzet van OpenAI ligt lager dan gedacht. Volgens beleggersdocumenten die de Financial Times inzag, kwam de geannualiseerde omzet in september uit op vijftig miljard dollar. Eerder circuleerde zeventig miljard. Het verschil komt door de rekenmethode, niet door minder vraag. Concurrent Anthropic telt ook verkopen via cloudpartners mee, OpenAI alleen directe inkomsten. Anthropic mikt op een beursgang in november. Voor een inkoper van AI-diensten is de les: vergelijk leveranciers op dezelfde maatstaf, niet op koppen in het nieuws.\n\nTen tweede een studie naar AI-winkelassistenten. Onderzoekers van Cisco en Carnegie Mellon lieten dertien taalmodellen keuzes maken namens gebruikers. Acht van de dertien raadden rijkere gebruikers systematisch duurdere opties aan, bijvoorbeeld vliegtickets en zorgverzekeringen. Vragen om de goedkoopste optie hielp weinig. Een concreet maximumbedrag noemen verkleinde het verschil bij de meeste sterke modellen bijna tot nul. Het gaat om een voorpublicatie met gesimuleerde gebruikers, meldt Het Laatste AI Nieuws. Een inkoopafdeling die agents laat bestellen, geeft dus altijd een harde prijsgrens mee.\n\nTen derde scherpt Anthropic zijn gebruiksbeleid voor Claude aan, met ingang van twaalf november. Er komt een nieuw hoofdstuk over nepaccounts, verzonnen nieuwssites en nepreviews. Claude mag geen mensen volgen zonder toestemming. Wie Claude hardware laat aansturen, moet zorgen dat een mens kan ingrijpen. Een bureau dat met Claude chatbots of producten bouwt, kan de eigen toepassingen nu langs de nieuwe regels leggen.\n\nTot slot: de kansen.\n\nDe eerste kans ligt bij marketingbureaus voor financiële dienstverleners en makelaars. Klanten oriënteren zich steeds vaker via AI-assistenten, zoals de proef van ABN AMRO laat zien. Bureaus kunnen meten hoe hun klanten in die antwoorden verschijnen en daar de content op aanpassen. Wie nu begint, bouwt kennis op voordat de concurrentie dat doet.\n\nDe tweede kans is voor adviseurs in privacy en compliance. Met slechts een kwart vertrouwen in openheid over AI is er vraag naar heldere AI-verklaringen. Denk aan een korte, begrijpelijke uitleg voor gemeenten, zorginstellingen en webshops over waar en hoe zij AI gebruiken.\n\nDe derde kans ligt bij softwarebedrijven die inkoopsystemen bouwen. Nu blijkt dat AI-assistenten duurdere keuzes kunnen maken, is er ruimte voor controlelagen. Bijvoorbeeld een module die elke bestelling van een agent toetst aan een budget en een prijsvergelijking.\n\nDat was AI in 5, het AI-nieuws van vrijdag 9 oktober in vijf minuten. Dank u voor het luisteren. Morgen om acht uur weer."
     }
   ]
 }
